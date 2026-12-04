@@ -1,0 +1,2285 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Muhammad A. Yunas — VP &amp; Senior Director, Product Marketing | Physical AI, Industrial AI &amp; OT/IT Convergence</title>
+<meta content="Muhammad A. Yunas — Product Marketing &amp; Go-to-Market Executive with 18+ years bridging Operational Technology (OT) and Enterprise IT across Schneider Electric, Dell Technologies, Uptake, and UST." name="description"/>
+<link href="https://muhammad-yunas.com/" rel="canonical"/>
+<!-- Open Graph Metadata -->
+<meta content="website" property="og:type"/>
+<meta content="https://muhammad-yunas.com/" property="og:url"/>
+<meta content="Muhammad A. Yunas" property="og:site_name"/>
+<meta content="Muhammad A. Yunas — Translating Silicon into Steel." property="og:title"/>
+<meta content="Eighteen years turning complex industrial and enterprise technology into clear buyer value, shorter sales cycles, and durable revenue—long before Physical AI had a name." property="og:description"/>
+<meta content="https://muhammad-yunas.com/assets/og-preview.jpg" property="og:image"/>
+<!-- Twitter Card Metadata -->
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="https://muhammad-yunas.com/" name="twitter:url"/>
+<meta content="Muhammad A. Yunas — Translating Silicon into Steel." name="twitter:title"/>
+<meta content="VP &amp; Senior Director, Product Marketing | 18+ Years Bridging Plant-Floor OT Reality &amp; Enterprise IT Scale." name="twitter:description"/>
+<meta content="https://muhammad-yunas.com/assets/og-preview.jpg" name="twitter:image"/>
+<!-- Google Analytics 4: Uncomment below and replace G-XXXXXXXXXX with your GA4 Measurement ID to enable tracking -->
+<!--
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-XXXXXXXXXX');
+  </script>
+  -->
+<!-- Typography: Plus Jakarta Sans (Display), Inter (UI/Body), Space Grotesk (Accent), JetBrains Mono (Metrics & Scope) -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;family=JetBrains+Mono:wght@400;500;600&amp;family=Plus+Jakarta+Sans:wght@600;700;800&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS CDN -->
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            obsidian: {
+              950: '#060B14',
+              900: '#070C15',
+              850: '#0C1322',
+              800: '#111B2E',
+              750: '#17243D',
+            },
+            ambercore: {
+              copper: '#EA580C',
+              amber: '#F59E0B',
+              gold: '#FBBF24',
+              rose: '#FDA4AF',
+            },
+            silicon: {
+              cyan: '#06B6D4',
+              sky: '#38BDF8',
+            },
+            ivory: '#F8FAFC',
+          },
+          fontFamily: {
+            display: ['"Plus Jakarta Sans"', 'Inter', '-apple-system', 'BlinkMacSystemFont', 'sans-serif'],
+            accent: ['"Space Grotesk"', 'Inter', 'sans-serif'],
+            sans: ['Inter', '-apple-system', 'BlinkMacSystemFont', 'sans-serif'],
+            mono: ['"JetBrains Mono"', 'ui-monospace', 'SFMono-Regular', 'monospace'],
+          }
+        }
+      }
+    };
+  </script>
+<style>
+    /* =========================================================================
+     * GLOBAL THEME, GLASS SURFACES, EDGE HIGHLIGHTS & MOTION GUARDRAILS
+     * ========================================================================= */
+    html, body {
+      background-color: #060B14;
+      color: #F8FAFC;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      overflow-x: hidden;
+      width: 100%;
+    }
+
+    /* Glassmorphic executive card surfaces */
+    .exec-card {
+      background: linear-gradient(155deg, rgba(17, 27, 46, 0.82) 0%, rgba(12, 19, 34, 0.94) 100%);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border: 1px solid rgba(148, 163, 184, 0.14);
+      box-shadow: 0 24px 56px -28px rgba(0, 0, 0, 0.9);
+      transition: transform 260ms cubic-bezier(0.22, 1, 0.36, 1),
+                  border-color 260ms ease,
+                  box-shadow 260ms ease;
+    }
+
+    .exec-card:hover {
+      transform: translateY(-2px);
+      border-color: rgba(248, 250, 252, 0.22);
+      box-shadow: 0 28px 64px -24px rgba(0, 0, 0, 0.95);
+    }
+
+    /* Refined top-edge luminosity accents */
+    .edge-amber, .edge-cyan, .edge-gold, .edge-bridge {
+      position: relative;
+      overflow: hidden;
+    }
+    .edge-amber::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0; height: 2px;
+      background: linear-gradient(90deg, rgba(234, 88, 12, 0.12) 0%, #F59E0B 50%, rgba(251, 191, 36, 0.12) 100%);
+    }
+    .edge-cyan::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0; height: 2px;
+      background: linear-gradient(90deg, rgba(6, 182, 212, 0.12) 0%, #38BDF8 50%, rgba(56, 189, 248, 0.12) 100%);
+    }
+    .edge-gold::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0; height: 2px;
+      background: linear-gradient(90deg, rgba(245, 158, 11, 0.15) 0%, #FDE68A 50%, rgba(245, 158, 11, 0.15) 100%);
+    }
+    .edge-bridge::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0; height: 2px;
+      background: linear-gradient(90deg, #EA580C 0%, #FBBF24 50%, #38BDF8 100%);
+    }
+
+    /* Warm amber-to-gold gradient for "Steel." */
+    .steel-gradient {
+      background: linear-gradient(105deg, #F59E0B 0%, #FBBF24 52%, #FEF08A 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    /* Hero contrast veil preserving edge-to-edge horizon brilliance */
+    .hero-veil {
+      background:
+        radial-gradient(ellipse 72% 72% at 24% 46%, rgba(6, 11, 20, 0.68) 0%, rgba(6, 11, 20, 0.25) 68%, rgba(6, 11, 20, 0.42) 100%),
+        linear-gradient(180deg, rgba(6, 11, 20, 0.56) 0%, rgba(6, 11, 20, 0.06) 44%, rgba(6, 11, 20, 0.84) 93%, #060B14 100%);
+    }
+
+    /* Subtle widescreen atmospheric depth on lower sections */
+    .section-glow {
+      background-image:
+        radial-gradient(circle at 6% 16%, rgba(56, 189, 248, 0.065) 0%, transparent 38%),
+        radial-gradient(circle at 94% 82%, rgba(245, 158, 11, 0.075) 0%, transparent 40%);
+    }
+
+    /* Hairline horizon divider */
+    .horizon-seam {
+      height: 1px;
+      background: linear-gradient(90deg, rgba(234, 88, 12, 0) 0%, rgba(245, 158, 11, 0.4) 30%, rgba(251, 191, 36, 0.65) 50%, rgba(56, 189, 248, 0.4) 70%, rgba(56, 189, 248, 0) 100%);
+    }
+
+    /* Vertical gradient spine for Experience Timeline */
+    .timeline-line {
+      background: linear-gradient(180deg, #FBBF24 0%, #38BDF8 52%, #EA580C 100%);
+    }
+
+    /* Scroll reveal animations */
+    .reveal {
+      opacity: 0;
+      transform: translateY(16px);
+      transition: opacity 640ms cubic-bezier(0.22, 1, 0.36, 1), transform 640ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .reveal.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Interactive panel fade */
+    .panel-fade {
+      animation: panelReveal 260ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    @keyframes panelReveal {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Slide-over drawer motion */
+    .drawer-sheet {
+      transform: translateX(100%);
+      transition: transform 300ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .drawer-active .drawer-sheet {
+      transform: translateX(0);
+    }
+
+    /* Anti-bot hidden honeypot field */
+    .hp-shield {
+      position: absolute !important;
+      left: -9999px !important;
+      width: 1px !important;
+      height: 1px !important;
+      opacity: 0 !important;
+      pointer-events: none !important;
+    }
+
+    /* Subtle dark scrollbar for drawer */
+    .custom-scroll::-webkit-scrollbar { width: 6px; }
+    .custom-scroll::-webkit-scrollbar-track { background: rgba(6, 11, 20, 0.5); }
+    .custom-scroll::-webkit-scrollbar-thumb { background: rgba(148, 163, 184, 0.28); border-radius: 999px; }
+
+    @media (prefers-reduced-motion: reduce) {
+      .reveal { opacity: 1; transform: none; transition: none; }
+      .exec-card:hover { transform: none; }
+      html { scroll-behavior: auto; }
+    }
+  html {scroll-padding-top: 84px;}
+@media (prefers-reduced-motion: reduce) { * {animation-duration: 0.01ms !important;} }
+</style>
+</head>
+<body class="bg-obsidian-950 text-ivory selection:bg-ambercore-amber/30 selection:text-ivory">
+<!-- ==================== STICKY TRANSLUCENT NAVIGATION (5 LINKS + 3-ICON EXECUTIVE DOCK) ==================== -->
+<header class="fixed top-0 inset-x-0 z-40 bg-obsidian-950/75 backdrop-blur-xl border-b border-white/10" id="site-header">
+<nav aria-label="Primary Navigation" class="max-w-[1360px] mx-auto px-5 sm:px-8 lg:px-12 h-16 flex items-center justify-between gap-4">
+<!-- Brand Wordmark -->
+<a class="inline-flex items-center gap-2.5 group focus:outline-none focus-visible:ring-2 focus-visible:ring-ambercore-amber rounded-lg py-1 shrink-0" href="#top">
+<span aria-hidden="true" class="relative flex h-2.5 w-2.5 shrink-0">
+<span class="absolute inline-flex h-full w-full rounded-full bg-gradient-to-r from-ambercore-amber to-silicon-sky opacity-70 group-hover:scale-125 transition-transform"></span>
+<span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-gradient-to-tr from-ambercore-copper via-ambercore-gold to-silicon-sky"></span>
+</span>
+<span class="font-display text-xs sm:text-sm font-bold tracking-[0.18em] uppercase text-ivory group-hover:text-ambercore-gold transition-colors">
+          Muhammad A. Yunas
+        </span>
+</a>
+<!-- Strictly 5 Clean Section Links (Desktop) -->
+<div class="hidden lg:flex items-center gap-8 xl:gap-10">
+<a class="text-sm font-medium text-slate-300 hover:text-ivory transition-colors py-1" href="#results">Track Record</a><a class="text-sm font-medium text-slate-300 hover:text-ivory transition-colors py-1" href="#bridge">Commercial Bridge</a>
+
+<a class="text-sm font-medium text-slate-300 hover:text-ivory transition-colors py-1" href="#operating-system">PMM Operating System</a>
+<a class="text-sm font-medium text-slate-300 hover:text-ivory transition-colors py-1" href="#experience">Experience</a>
+<a class="text-sm font-medium text-slate-300 hover:text-ivory transition-colors py-1" href="#thought-leadership">Insights</a><a class="text-sm font-medium text-slate-300 hover:text-ivory transition-colors py-1" href="#contact">Contact</a>
+</div>
+<!-- Compact 3-Icon Executive Dock + Mobile Hamburger -->
+<div class="flex items-center gap-2 shrink-0">
+<!-- 1. Masked Email Icon -->
+<button aria-label="Open spam-protected direct email" class="inline-flex items-center justify-center w-9 h-9 rounded-full border border-ambercore-amber/40 bg-obsidian-850/90 text-ambercore-gold hover:bg-ambercore-amber hover:text-obsidian-950 hover:border-ambercore-amber transition-all duration-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-ambercore-amber" data-open-email="VP / Head of PMM Mandate" title="Direct Email (Spam-Protected)" type="button">
+<svg aria-hidden="true" class="w-4 h-4" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9" viewbox="0 0 24 24">
+<rect height="16" rx="2" width="20" x="2" y="4"></rect>
+<path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+</svg>
+</button>
+<!-- 2. LinkedIn Icon -->
+<a aria-label="Open Muhammad Yunas LinkedIn profile" class="inline-flex items-center justify-center w-9 h-9 rounded-full border border-silicon-sky/40 bg-obsidian-850/90 text-silicon-sky hover:bg-silicon-sky hover:text-obsidian-950 hover:border-silicon-sky transition-all duration-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-silicon-sky" href="https://linkedin.com/in/muhammad-yunas" rel="noopener noreferrer" target="_blank" title="LinkedIn Profile">
+<svg aria-hidden="true" class="w-4 h-4" fill="currentColor" viewbox="0 0 24 24">
+<path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"></path>
+</svg>
+</a>
+<!-- 3. Ask My Brief Icon -->
+<button aria-label="Open Ask My Brief curated executive Q&amp;A" class="inline-flex items-center justify-center w-9 h-9 rounded-full border border-emerald-400/40 bg-obsidian-850/90 text-emerald-300 hover:bg-emerald-400 hover:text-obsidian-950 hover:border-emerald-400 transition-all duration-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-emerald-400" data-open-brief="" title="Ask My Brief — Verified Q&amp;A" type="button">
+<svg aria-hidden="true" class="w-4 h-4" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9" viewbox="0 0 24 24">
+<path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10"></path>
+<path d="m9 12 2 2 4-4"></path>
+</svg>
+</button>
+<!-- Mobile Menu Toggle -->
+<button aria-controls="mobile-menu" aria-expanded="false" class="lg:hidden inline-flex items-center justify-center w-10 h-10 ml-1 rounded-xl border border-white/15 bg-obsidian-850/90 text-slate-300 hover:text-ivory transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-ambercore-amber" id="mobile-menu-btn" type="button">
+<span class="sr-only">Toggle navigation menu</span>
+<svg aria-hidden="true" class="w-5 h-5" fill="none" id="menu-icon-open" stroke="currentColor" stroke-linecap="round" stroke-width="1.8" viewbox="0 0 24 24">
+<path d="M4 7h16"></path>
+<path d="M4 12h16"></path>
+<path d="M4 17h16"></path>
+</svg>
+<svg aria-hidden="true" class="w-5 h-5 hidden" fill="none" id="menu-icon-close" stroke="currentColor" stroke-linecap="round" stroke-width="1.8" viewbox="0 0 24 24">
+<path d="M18 6 6 18"></path>
+<path d="m6 6 12 12"></path>
+</svg>
+</button>
+</div>
+</nav>
+<!-- Mobile Navigation Drawer -->
+<div class="hidden lg:hidden border-t border-white/10 bg-obsidian-950/95 backdrop-blur-xl" id="mobile-menu">
+<div class="max-w-[1360px] mx-auto px-5 py-4 flex flex-col gap-1">
+<a class="mobile-nav-link text-base font-medium text-slate-200 hover:text-ambercore-gold py-3 px-3 rounded-xl hover:bg-white/5 transition-colors" href="#results">Track Record</a><a class="mobile-nav-link text-base font-medium text-slate-200 hover:text-ambercore-gold py-3 px-3 rounded-xl hover:bg-white/5 transition-colors" href="#bridge">Commercial Bridge</a>
+
+<a class="mobile-nav-link text-base font-medium text-slate-200 hover:text-ambercore-gold py-3 px-3 rounded-xl hover:bg-white/5 transition-colors" href="#operating-system">PMM Operating System</a>
+<a class="mobile-nav-link text-base font-medium text-slate-200 hover:text-ambercore-gold py-3 px-3 rounded-xl hover:bg-white/5 transition-colors" href="#experience">Experience</a>
+<a class="mobile-nav-link text-base font-medium text-slate-200 hover:text-ambercore-gold py-3 px-3 rounded-xl hover:bg-white/5 transition-colors" href="#thought-leadership">Insights</a><a class="mobile-nav-link text-base font-medium text-slate-200 hover:text-ambercore-gold py-3 px-3 rounded-xl hover:bg-white/5 transition-colors" href="#contact">Contact</a>
+</div>
+</div>
+</header>
+<main id="top">
+<!-- ==================== 1. FULL-BLEED WIDESCREEN HERO SECTION ==================== -->
+<section class="relative min-h-[94vh] flex flex-col justify-center pt-24 pb-12 sm:pt-28 sm:pb-16 lg:pt-32 lg:pb-16 overflow-hidden bg-obsidian-950" id="hero-section">
+<!-- Edge-to-Edge Corona Sunset Horizon + Shimmering Ocean + Precision Cyan Grid Canvas -->
+<canvas aria-hidden="true" class="absolute inset-0 w-full h-full block pointer-events-none" id="horizon-canvas"></canvas>
+<!-- Balanced Contrast Scrim -->
+<div aria-hidden="true" class="hero-veil absolute inset-0 pointer-events-none"></div>
+<div class="relative z-10 max-w-[1360px] mx-auto px-5 sm:px-8 lg:px-12 w-full">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-10 xl:gap-14 items-center">
+<!-- LEFT 7 COLUMNS: CORE POSITIONING & 3-ICON ACTION DOCK -->
+<div class="lg:col-span-7">
+<!-- Eyebrow Pill -->
+<div class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-obsidian-850/85 backdrop-blur-md border border-ambercore-amber/35 shadow-[0_0_30px_-8px_rgba(245,158,11,0.45)] mb-6 sm:mb-7">
+<span aria-hidden="true" class="w-1.5 h-1.5 rounded-full bg-ambercore-amber"></span>
+<span class="font-mono text-[11px] sm:text-xs font-medium tracking-[0.16em] uppercase text-slate-200">
+                18+ Years  •  OT / IT Convergence  •  New York
+              </span>
+<span aria-hidden="true" class="w-1.5 h-1.5 rounded-full bg-silicon-sky"></span>
+</div>
+<!-- Commanding Headline -->
+<p class="text-sm font-semibold uppercase tracking-widest text-ambercore-gold mb-3">Executive GTM &amp; Product Marketing Leader</p><h1 class="font-display text-4xl sm:text-5xl xl:text-[4.35rem] font-extrabold leading-[1.05] tracking-[-0.03em] text-ivory mb-5 sm:mb-6">
+              Translating Silicon into <span class="steel-gradient">Steel.</span>
+</h1>
+<!-- Authentic Subheadline -->
+<p class="text-base sm:text-xl leading-relaxed text-slate-100 max-w-2xl font-normal mb-4">Commercializing Physical AI, Industrial AI and Enterprise Technology.</p>
+<!-- Second Concise Operator Line -->
+<p class="text-sm sm:text-base lg:text-lg leading-relaxed text-slate-300 max-w-xl font-light mb-8 sm:mb-9">18+ years bridging plant-floor complexity and enterprise scale to build differentiated markets, accelerate adoption and drive revenue growth.</p>
+<!-- Prominent 3-Icon Executive Action Dock -->
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-3.5"><a class="rounded-xl bg-ambercore-gold text-obsidian-950 px-5 py-4 font-bold text-center focus-visible:ring-2" href="#results">View Track Record</a><button class="rounded-xl border border-white/30 bg-obsidian-850 px-5 py-4 font-semibold text-center" data-open-email="Request Executive Resume" type="button">Request Résumé</button><button class="rounded-xl border border-white/20 bg-obsidian-850 px-5 py-4 font-semibold text-center" data-open-email="Executive Leadership Opportunity" type="button">Contact</button></div>
+</div>
+<!-- RIGHT 5 COLUMNS: EXECUTIVE COMMAND CARD (ELIMINATES WIDESCREEN DEAD SPACE) -->
+<div class="lg:col-span-5">
+<aside class="exec-card edge-bridge rounded-3xl p-6 sm:p-7 border-white/15">
+<!-- Card Header + Live Availability Pill -->
+<div class="flex flex-wrap items-center justify-between gap-2 pb-4 mb-5 border-b border-white/10">
+<p class="font-mono text-[11px] font-semibold uppercase tracking-[0.18em] text-ambercore-gold">
+                  The Commercial Bridge
+                </p>
+<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-emerald-400/10 border border-emerald-400/30 font-mono text-[10px] font-medium text-emerald-300">
+<span aria-hidden="true" class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span>
+                  Available for VP / Head of PMM &amp; Advisory
+                </span>
+</div>
+<!-- Visual 3-Layer OT <-> Bridge <-> IT Flow -->
+<div class="space-y-2 mb-5">
+<div class="rounded-xl bg-ambercore-amber/10 border border-ambercore-amber/30 px-3.5 py-2.5 flex items-center justify-between gap-2">
+<span class="font-display text-xs font-bold text-ambercore-gold">Plant Floor &amp; OT</span>
+<span class="text-[11px] text-slate-300 text-right">Manuals, Uptime, Tribal Knowledge</span>
+</div>
+<div aria-hidden="true" class="flex items-center justify-center text-xs font-mono text-ambercore-gold/80 leading-none py-0.5">↔</div>
+<div class="rounded-xl bg-gradient-to-r from-ambercore-copper/20 via-ambercore-gold/15 to-silicon-sky/20 border border-ambercore-gold/45 px-3.5 py-2.5 flex items-center justify-between gap-2">
+<span class="font-display text-xs font-bold text-ivory">Muhammad A. Yunas</span>
+<span class="text-[11px] text-ambercore-gold font-medium text-right">Narrative, Pricing, Enablement</span>
+</div>
+<div aria-hidden="true" class="flex items-center justify-center text-xs font-mono text-silicon-sky/80 leading-none py-0.5">↔</div>
+<div class="rounded-xl bg-silicon-sky/10 border border-silicon-sky/30 px-3.5 py-2.5 flex items-center justify-between gap-2">
+<span class="font-display text-xs font-bold text-silicon-sky">Engineering &amp; IT</span>
+<span class="text-[11px] text-slate-300 text-right">AI, Telemetry, Architecture</span>
+</div>
+</div>
+<!-- 3 Quick Proof Tiles -->
+<div class="grid grid-cols-3 gap-2.5 mb-5"><div class="rounded-xl bg-obsidian-950/80 border border-white/10 p-3 text-center"><p class="font-mono text-base font-bold text-ivory">18+</p><p class="text-xs text-slate-400 mt-1">Years of experience</p></div><div class="rounded-xl bg-obsidian-950/80 border border-white/10 p-3 text-center"><p class="font-mono text-base font-bold text-ivory">200+</p><p class="text-xs text-slate-400 mt-1">Dell partner ecosystem</p></div><div class="rounded-xl bg-obsidian-950/80 border border-white/10 p-3 text-center"><p class="font-mono text-base font-bold text-ivory">OT / IT</p><p class="text-xs text-slate-400 mt-1">Commercial specialization</p></div></div>
+<!-- 3 One-Click Starter Prompt Chips -->
+<div>
+<p class="font-mono text-[10px] uppercase tracking-[0.16em] text-slate-400 mb-2">
+                  Instant Executive Screen • Ask My Brief
+                </p>
+
+</div>
+</aside>
+</div>
+</div>
+<!-- Full-Width Bottom Hero Trust Bar -->
+<div class="mt-12 lg:mt-14 pt-6 border-t border-white/10 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+<div class="flex flex-wrap items-center gap-x-4 gap-y-2 text-xs sm:text-sm text-slate-300">
+<span class="font-mono text-[11px] uppercase tracking-[0.2em] text-slate-400 mr-1">Proven Across</span>
+<span class="font-accent font-semibold text-ivory tracking-tight">Schneider Electric</span>
+<span aria-hidden="true" class="text-ambercore-amber/70">•</span>
+<span class="font-accent font-semibold text-ivory tracking-tight">Dell Technologies</span>
+<span aria-hidden="true" class="text-ambercore-amber/70">•</span>
+<span class="font-accent font-semibold text-ivory tracking-tight">Uptake</span>
+<span aria-hidden="true" class="text-ambercore-amber/70">•</span>
+<span class="font-accent font-semibold text-ivory tracking-tight">UST</span>
+</div>
+<a class="inline-flex items-center gap-2 font-mono text-xs uppercase tracking-[0.14em] text-ambercore-gold hover:text-ivory transition-colors self-start sm:self-auto" href="#results">
+<span>Explore the Track Record</span>
+<span aria-hidden="true">↓</span>
+</a>
+</div>
+</div>
+<!-- Subtle Luminous Horizon Seam -->
+<div aria-hidden="true" class="horizon-seam absolute bottom-0 inset-x-0"></div>
+</section>
+<!-- ==================== 2. SECTION: THE BRIDGE (OT / IT / EXECUTIVE 3-LENS SWITCHER) ==================== -->
+<section class="relative py-20 sm:py-28 bg-obsidian-850/45 section-glow" id="results">
+<div class="max-w-[1360px] mx-auto px-5 sm:px-8 lg:px-12">
+<div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-12 reveal">
+<div class="max-w-3xl">
+<p class="font-mono text-xs font-medium tracking-[0.2em] uppercase text-silicon-sky mb-3">
+              Track Record
+            </p>
+<h2 class="font-display text-3xl sm:text-5xl font-bold tracking-[-0.025em] text-ivory mb-4">Commercial Track Record.</h2>
+<p class="text-base sm:text-lg text-slate-300 font-light leading-relaxed">Selected commercialization mandates across industrial infrastructure, enterprise technology and B2B software.</p>
+</div>
+
+</div>
+<!-- 3x2 Desktop / 2x3 Tablet / 1-Col Mobile KPI Grid -->
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 reveal" id="kpi-grid"><article class="exec-card edge-bridge rounded-2xl p-7 flex flex-col justify-between"><div><h3 class="font-display text-xl font-bold text-ivory mb-3">200+ partner ecosystem</h3><p class="text-sm text-slate-300 leading-relaxed">Lifecycle governance across a global partner ecosystem; aligning commercial messaging and enablement.</p></div><p class="font-mono text-xs uppercase tracking-wider text-silicon-sky mt-6 pt-4 border-t border-white/10">Dell Technologies</p></article><article class="exec-card edge-bridge rounded-2xl p-7 flex flex-col justify-between"><div><h3 class="font-display text-xl font-bold text-ivory mb-3">Industrial AI commercialization</h3><p class="text-sm text-slate-300 leading-relaxed">Predictive maintenance positioning for manufacturing, energy and process industries.</p></div><p class="font-mono text-xs uppercase tracking-wider text-silicon-sky mt-6 pt-4 border-t border-white/10">Uptake</p></article><article class="exec-card edge-bridge rounded-2xl p-7 flex flex-col justify-between"><div><h3 class="font-display text-xl font-bold text-ivory mb-3">Category creation</h3><p class="text-sm text-slate-300 leading-relaxed">Commercialization of data center infrastructure and intelligent physical operations.</p></div><p class="font-mono text-xs uppercase tracking-wider text-silicon-sky mt-6 pt-4 border-t border-white/10">Schneider Electric</p></article><article class="exec-card edge-bridge rounded-2xl p-7 flex flex-col justify-between"><div><h3 class="font-display text-xl font-bold text-ivory mb-3">Enterprise GTM strategy</h3><p class="text-sm text-slate-300 leading-relaxed">Industrial IoT and engineering services positioning across enterprise markets.</p></div><p class="font-mono text-xs uppercase tracking-wider text-silicon-sky mt-6 pt-4 border-t border-white/10">UST</p></article><article class="exec-card edge-bridge rounded-2xl p-7 flex flex-col justify-between"><div><h3 class="font-display text-xl font-bold text-ivory mb-3">Cyber Recovery &amp; Data Protection</h3><p class="text-sm text-slate-300 leading-relaxed">Product marketing experience across enterprise resilience and data protection.</p></div><p class="font-mono text-xs uppercase tracking-wider text-silicon-sky mt-6 pt-4 border-t border-white/10">Dell Technologies</p></article><article class="exec-card edge-bridge rounded-2xl p-7 flex flex-col justify-between"><div><h3 class="font-display text-xl font-bold text-ivory mb-3">Physical AI &amp; GTM</h3><p class="text-sm text-slate-300 leading-relaxed">Advisory work at the intersection of industrial autonomy and commercial strategy.</p></div><p class="font-mono text-xs uppercase tracking-wider text-silicon-sky mt-6 pt-4 border-t border-white/10">Independent Advisory</p></article></div>
+</div>
+</section><section class="relative py-20 sm:py-28 bg-obsidian-900 section-glow" id="bridge">
+<div class="max-w-[1360px] mx-auto px-5 sm:px-8 lg:px-12">
+<!-- Section Header -->
+<div class="max-w-3xl mb-12 reveal">
+<p class="font-mono text-xs font-medium tracking-[0.2em] uppercase text-ambercore-gold mb-3">
+            The Bridge  •  Plain-English Translation
+          </p>
+<h2 class="font-display text-3xl sm:text-5xl font-bold tracking-[-0.025em] text-ivory mb-5">
+            Two Worlds. One Commercial Language.
+          </h2>
+<p class="text-base sm:text-lg leading-relaxed text-slate-300 font-light">
+            OT runs on handbooks, safety protocols, shift logs, and hard-earned tribal knowledge. IT speaks architecture, models, latency, and cyber governance. Enterprise deals stall when neither side trusts the other’s language. I translate both directions so real operations adopt real technology.
+          </p>
+</div>
+<!-- Interactive 3-Lens Switcher Shell -->
+<div class="reveal exec-card edge-amber rounded-3xl p-5 sm:p-8 lg:p-10 transition-colors duration-300" id="lens-shell">
+<!-- Tab Bar -->
+<div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4 pb-6 mb-8 border-b border-white/10">
+<div>
+<span class="font-mono text-[11px] uppercase tracking-[0.18em] text-slate-400">
+                Select Stakeholder Lens
+              </span>
+<p class="text-xs text-slate-400 mt-1">See how each side of the buying committee experiences the bridge.</p>
+</div>
+<div aria-label="Stakeholder Perspective Switcher" class="grid grid-cols-1 sm:grid-cols-3 gap-2 p-1.5 rounded-2xl bg-obsidian-950/90 border border-white/10" role="tablist">
+<button aria-controls="panel-ot" aria-selected="true" class="lens-tab px-5 py-3 rounded-xl text-sm font-semibold transition-all duration-200 border bg-ambercore-amber/15 text-ambercore-gold border-ambercore-amber/55 shadow-[0_0_22px_-8px_rgba(245,158,11,0.65)] focus:outline-none focus-visible:ring-2 focus-visible:ring-ambercore-amber" data-lens="ot" id="tab-ot" role="tab" type="button">
+                Plant Floor &amp; OT
+              </button>
+<button aria-controls="panel-it" aria-selected="false" class="lens-tab px-5 py-3 rounded-xl text-sm font-medium transition-all duration-200 border border-transparent text-slate-300 hover:text-ivory focus:outline-none focus-visible:ring-2 focus-visible:ring-silicon-sky" data-lens="it" id="tab-it" role="tab" type="button">
+                Engineering &amp; IT
+              </button>
+<button aria-controls="panel-exec" aria-selected="false" class="lens-tab px-5 py-3 rounded-xl text-sm font-medium transition-all duration-200 border border-transparent text-slate-300 hover:text-ivory focus:outline-none focus-visible:ring-2 focus-visible:ring-ambercore-gold" data-lens="exec" id="tab-exec" role="tab" type="button">
+                Boardroom &amp; P&amp;L
+              </button>
+</div>
+</div>
+<!-- LENS PANEL 1: PLANT FLOOR & OT (AMBER) -->
+<div aria-labelledby="tab-ot" class="panel-fade grid grid-cols-1 lg:grid-cols-12 gap-6 xl:gap-8" id="panel-ot" role="tabpanel">
+<div class="lg:col-span-5 space-y-5">
+<div class="rounded-2xl bg-obsidian-950/80 border border-ambercore-amber/25 p-6">
+<p class="font-mono text-[11px] uppercase tracking-[0.18em] text-ambercore-amber mb-3">What They Care About</p>
+<h3 class="font-display text-xl font-bold text-ivory mb-3">Uptime, safety, and tools that respect real workflows.</h3>
+<p class="text-sm text-slate-300 leading-relaxed">
+                  Decades of operational truth live in paper manuals, maintenance handbooks, shift-change notes, and the instincts of veteran technicians who know when a turbine or line sounds wrong before any dashboard flashes red.
+                </p>
+</div>
+<div class="rounded-2xl bg-obsidian-950/80 border border-white/10 p-6">
+<p class="font-mono text-[11px] uppercase tracking-[0.18em] text-rose-300 mb-3">Why Most Tech Pitches Fail Them</p>
+<p class="text-sm text-slate-300 leading-relaxed">
+                  Software vendors walk into facilities tossing around AI buzzwords and cloud jargon while ignoring safety rules, air-gapped networks, and crew reality. Plant leaders smell hype immediately and shut the rollout down.
+                </p>
+</div>
+</div>
+<div class="lg:col-span-7 rounded-2xl bg-gradient-to-br from-ambercore-amber/10 via-obsidian-950/90 to-obsidian-950 border border-ambercore-amber/35 p-6 sm:p-8 flex flex-col justify-between">
+<div>
+<div class="inline-flex items-center gap-2 font-mono text-[11px] uppercase tracking-[0.18em] text-ambercore-gold mb-3">
+<span class="w-2 h-2 rounded-full bg-ambercore-amber"></span>
+<span>How Muhammad Bridges the Gap</span>
+</div>
+<h3 class="font-display text-2xl sm:text-3xl font-bold text-ivory mb-4 leading-snug">
+                  Draw out tribal knowledge in plain language—never talk down to the floor.
+                </h3>
+<p class="text-slate-200 leading-relaxed mb-6">
+                  I spend time with reliability engineers, facility directors, and operators so their practical constraints shape the product narrative from day one. Instead of pitching abstract models, I frame technology around fewer unplanned outages, cleaner shift handoffs, and preserving veteran know-how before experienced crews retire.
+                </p>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-3 pt-5 border-t border-white/10 text-xs">
+<div class="rounded-xl bg-obsidian-900/90 border border-ambercore-amber/20 p-3.5">
+<span class="block font-mono text-ambercore-gold font-semibold mb-1">01 • Listen</span>
+<span class="text-slate-300">Audit real handbooks, logs &amp; floor friction</span>
+</div>
+<div class="rounded-xl bg-obsidian-900/90 border border-ambercore-amber/20 p-3.5">
+<span class="block font-mono text-ambercore-gold font-semibold mb-1">02 • Validate</span>
+<span class="text-slate-300">Prove reliability on one critical asset first</span>
+</div>
+<div class="rounded-xl bg-obsidian-900/90 border border-ambercore-amber/20 p-3.5">
+<span class="block font-mono text-ambercore-gold font-semibold mb-1">03 • Scale</span>
+<span class="text-slate-300">Turn skeptical sites into multi-plant champions</span>
+</div>
+</div>
+</div>
+</div>
+<!-- LENS PANEL 2: ENGINEERING & IT (CYAN) -->
+<div aria-labelledby="tab-it" class="panel-fade hidden grid grid-cols-1 lg:grid-cols-12 gap-6 xl:gap-8" id="panel-it" role="tabpanel">
+<div class="lg:col-span-5 space-y-5">
+<div class="rounded-2xl bg-obsidian-950/80 border border-silicon-sky/25 p-6">
+<p class="font-mono text-[11px] uppercase tracking-[0.18em] text-silicon-sky mb-3">What They Care About</p>
+<h3 class="font-display text-xl font-bold text-ivory mb-3">Architecture integrity, latency, security, and clean integration.</h3>
+<p class="text-sm text-slate-300 leading-relaxed">
+                  Product, AI, and enterprise IT teams build serious systems—edge inference, resilient telemetry pipelines, cyber-physical recovery, and low-latency automation—and want their engineering advantage represented accurately.
+                </p>
+</div>
+<div class="rounded-2xl bg-obsidian-950/80 border border-white/10 p-6">
+<p class="font-mono text-[11px] uppercase tracking-[0.18em] text-rose-300 mb-3">Why Most Tech Pitches Fail Them</p>
+<p class="text-sm text-slate-300 leading-relaxed">
+                  Generic marketing flattens hard-won engineering breakthroughs into vague slogans, while sales reps over-promise capabilities that stall during CIO, CISO, and technical architecture reviews.
+                </p>
+</div>
+</div>
+<div class="lg:col-span-7 rounded-2xl bg-gradient-to-br from-silicon-sky/10 via-obsidian-950/90 to-obsidian-950 border border-silicon-sky/35 p-6 sm:p-8 flex flex-col justify-between">
+<div>
+<div class="inline-flex items-center gap-2 font-mono text-[11px] uppercase tracking-[0.18em] text-silicon-sky mb-3">
+<span class="w-2 h-2 rounded-full bg-silicon-sky"></span>
+<span>How Muhammad Bridges the Gap</span>
+</div>
+<h3 class="font-display text-2xl sm:text-3xl font-bold text-ivory mb-4 leading-snug">
+                  Turn real technical benchmarks into buyer proof that clears security &amp; IT faster.
+                </h3>
+<p class="text-slate-200 leading-relaxed mb-6">
+                  I sit directly alongside engineering and product leaders to translate accuracy, latency, footprint, integration, and cyber-recovery specs into sharp competitive differentiation—while feeding real field objections back into roadmap prioritization.
+                </p>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-3 pt-5 border-t border-white/10 text-xs">
+<div class="rounded-xl bg-obsidian-900/90 border border-silicon-sky/20 p-3.5">
+<span class="block font-mono text-silicon-sky font-semibold mb-1">01 • Specs → Value</span>
+<span class="text-slate-300">Translate benchmarks into operational ROI</span>
+</div>
+<div class="rounded-xl bg-obsidian-900/90 border border-silicon-sky/20 p-3.5">
+<span class="block font-mono text-silicon-sky font-semibold mb-1">02 • Governance</span>
+<span class="text-slate-300">Unite OT uptime with IT/CISO cyber resilience</span>
+</div>
+<div class="rounded-xl bg-obsidian-900/90 border border-silicon-sky/20 p-3.5">
+<span class="block font-mono text-silicon-sky font-semibold mb-1">03 • Roadmap</span>
+<span class="text-slate-300">Bring buyer reality directly to Product</span>
+</div>
+</div>
+</div>
+</div>
+<!-- LENS PANEL 3: BOARDROOM & P&L (GOLD) -->
+<div aria-labelledby="tab-exec" class="panel-fade hidden grid grid-cols-1 lg:grid-cols-12 gap-6 xl:gap-8" id="panel-exec" role="tabpanel">
+<div class="lg:col-span-5 space-y-5">
+<div class="rounded-2xl bg-obsidian-950/80 border border-ambercore-gold/25 p-6">
+<p class="font-mono text-[11px] uppercase tracking-[0.18em] text-ambercore-gold mb-3">What They Care About</p>
+<h3 class="font-display text-xl font-bold text-ivory mb-3">Category control, shorter sales cycles, and compounding pipeline.</h3>
+<p class="text-sm text-slate-300 leading-relaxed">
+                  CEOs, CROs, and boards need complex, long-cycle technologies to move past pilot purgatory into repeatable enterprise revenue, defensible pricing power, and recognized analyst leadership.
+                </p>
+</div>
+<div class="rounded-2xl bg-obsidian-950/80 border border-white/10 p-6">
+<p class="font-mono text-[11px] uppercase tracking-[0.18em] text-rose-300 mb-3">Why Most Tech Pitches Fail Them</p>
+<p class="text-sm text-slate-300 leading-relaxed">
+                  Product, Engineering, Sales, and Partners tell four conflicting stories. Deals stall for quarters in multi-stakeholder buying committees while marketing burns budget on unvalidated messaging.
+                </p>
+</div>
+</div>
+<div class="lg:col-span-7 rounded-2xl bg-gradient-to-br from-ambercore-gold/10 via-obsidian-950/90 to-obsidian-950 border border-ambercore-gold/35 p-6 sm:p-8 flex flex-col justify-between">
+<div>
+<div class="inline-flex items-center gap-2 font-mono text-[11px] uppercase tracking-[0.18em] text-ambercore-gold mb-3">
+<span class="w-2 h-2 rounded-full bg-ambercore-gold"></span>
+<span>How Muhammad Bridges the Gap</span>
+</div>
+<h3 class="font-display text-2xl sm:text-3xl font-bold text-ivory mb-4 leading-snug">
+                  Act as the operating quarterback aligning Product, Sales, Channels &amp; Analysts.
+                </h3>
+<p class="text-slate-200 leading-relaxed mb-6">
+                  I build the category language before competitors claim it, establish disciplined pricing and packaging, equip direct and partner sales teams with sharp competitive battlecards, and align Gartner, Forrester, and IDC to expand addressable market.
+                </p>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-3 pt-5 border-t border-white/10 text-xs">
+<div class="rounded-xl bg-obsidian-900/90 border border-ambercore-gold/20 p-3.5">
+<span class="block font-mono text-ambercore-gold font-semibold mb-1">01 • Velocity</span>
+<span class="text-slate-300">Align commercial execution with buyer needs</span>
+</div>
+<div class="rounded-xl bg-obsidian-900/90 border border-ambercore-gold/20 p-3.5">
+<span class="block font-mono text-ambercore-gold font-semibold mb-1">02 • Expansion</span>
+<span class="text-slate-300">Align commercial execution with buyer needs</span>
+</div>
+<div class="rounded-xl bg-obsidian-900/90 border border-ambercore-gold/20 p-3.5">
+<span class="block font-mono text-ambercore-gold font-semibold mb-1">03 • Authority</span>
+<span class="text-slate-300">Align commercial execution with buyer needs</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<div aria-hidden="true" class="horizon-seam"></div>
+<!-- ==================== 3. SECTION: TRACK RECORD (ANIMATED 6-KPI PROOF STRIP) ==================== -->
+
+<div aria-hidden="true" class="horizon-seam"></div>
+<!-- ==================== 4. SECTION: THE LEAN AI-ENABLED PMM OPERATING SYSTEM ==================== -->
+<section class="relative py-20 sm:py-28 bg-obsidian-900 section-glow" id="operating-system">
+<div class="max-w-[1360px] mx-auto px-5 sm:px-8 lg:px-12">
+<!-- PART A: INTERACTIVE 4-PILLAR OPERATING SYSTEM ARCHITECTURE -->
+<div class="max-w-3xl mb-10 reveal">
+<p class="font-mono text-xs font-medium tracking-[0.2em] uppercase text-ambercore-gold mb-3">
+            Operating System  •  Modern PMM Architecture
+          </p>
+<h2 class="font-display text-3xl sm:text-5xl font-bold tracking-[-0.025em] text-ivory mb-4">Building a High-Performance PMM Engine at Enterprise Scale.</h2>
+<p class="text-base sm:text-lg text-slate-300 font-light leading-relaxed">Disciplined workflows turn customer insight into aligned positioning, effective enablement and repeatable commercialization. Explore each pillar to see the operating flow.</p>
+</div>
+<div class="reveal mb-16">
+<!-- 4 Clickable Pillar Selector Cards -->
+<div aria-label="PMM Operating System Pillars" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 mb-5" role="tablist">
+<button aria-selected="true" class="os-pillar-btn text-left rounded-2xl p-5 border transition-all duration-200 bg-obsidian-800/95 border-ambercore-amber/60 shadow-[0_0_28px_-12px_rgba(245,158,11,0.55)] focus:outline-none focus-visible:ring-2 focus-visible:ring-ambercore-amber" data-os-pillar="synthesis" role="tab" type="button">
+<div class="flex items-center justify-between mb-3">
+<span class="font-mono text-[11px] uppercase tracking-[0.16em] text-ambercore-gold">Pillar 01</span>
+<span class="w-2 h-2 rounded-full bg-ambercore-amber"></span>
+</div>
+<h3 class="font-display text-base font-bold text-ivory leading-snug">Win/Loss &amp; Tribal Knowledge Synthesis</h3>
+<p class="text-xs text-slate-400 mt-2">Field notes &amp; call transcripts to structured buyer truth</p>
+</button>
+<button aria-selected="false" class="os-pillar-btn text-left rounded-2xl p-5 border transition-all duration-200 bg-obsidian-850/75 border-white/10 hover:border-silicon-sky/45 focus:outline-none focus-visible:ring-2 focus-visible:ring-silicon-sky" data-os-pillar="radar" role="tab" type="button">
+<div class="flex items-center justify-between mb-3">
+<span class="font-mono text-[11px] uppercase tracking-[0.16em] text-silicon-sky">Pillar 02</span>
+<span class="w-2 h-2 rounded-full bg-silicon-sky/50"></span>
+</div>
+<h3 class="font-display text-base font-bold text-ivory leading-snug">Continuous Competitive &amp; Pricing Radar</h3>
+<p class="text-xs text-slate-400 mt-2">Track rival positioning &amp; packaging before deals stall</p>
+</button>
+<button aria-selected="false" class="os-pillar-btn text-left rounded-2xl p-5 border transition-all duration-200 bg-obsidian-850/75 border-white/10 hover:border-ambercore-gold/45 focus:outline-none focus-visible:ring-2 focus-visible:ring-ambercore-gold" data-os-pillar="enablement" role="tab" type="button">
+<div class="flex items-center justify-between mb-3">
+<span class="font-mono text-[11px] uppercase tracking-[0.16em] text-ambercore-gold">Pillar 03</span>
+<span class="w-2 h-2 rounded-full bg-ambercore-gold/50"></span>
+</div>
+<h3 class="font-display text-base font-bold text-ivory leading-snug">Persona-Specific Sales Enablement</h3>
+<p class="text-xs text-slate-400 mt-2">Modular decks, ROI proof &amp; battlecards by buyer role</p>
+</button>
+<button aria-selected="false" class="os-pillar-btn text-left rounded-2xl p-5 border transition-all duration-200 bg-obsidian-850/75 border-white/10 hover:border-emerald-400/45 focus:outline-none focus-visible:ring-2 focus-visible:ring-emerald-400" data-os-pillar="testing" role="tab" type="button">
+<div class="flex items-center justify-between mb-3">
+<span class="font-mono text-[11px] uppercase tracking-[0.16em] text-emerald-300">Pillar 04</span>
+<span class="w-2 h-2 rounded-full bg-emerald-400/50"></span>
+</div>
+<h3 class="font-display text-base font-bold text-ivory leading-snug">Rapid Message &amp; Launch Testing</h3>
+<p class="text-xs text-slate-400 mt-2">Validate category language before burning demand budget</p>
+</button>
+</div>
+<!-- Interactive Architecture Detail Panel: Operator Input -> Workflow -> Commercial Output -->
+<div class="exec-card edge-bridge rounded-3xl p-6 sm:p-8" id="os-detail-shell">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pb-5 mb-6 border-b border-white/10">
+<div>
+<p class="font-mono text-[11px] uppercase tracking-[0.18em] text-ambercore-gold" id="os-detail-kicker">Pillar 01 • System Flow</p>
+<h3 class="font-display text-xl sm:text-2xl font-bold text-ivory mt-1" id="os-detail-title">Win/Loss &amp; Tribal Knowledge Synthesis</h3>
+</div>
+<span class="font-mono text-[11px] px-3 py-1 rounded-full bg-obsidian-950/90 border border-white/15 text-slate-300 self-start sm:self-auto" id="os-detail-cadence">
+                Cadence: Weekly Signal Loop
+              </span>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-11 gap-4 lg:gap-0 items-stretch">
+<!-- Step 1: Operator Input -->
+<div class="lg:col-span-3 rounded-2xl bg-obsidian-950/85 border border-ambercore-amber/25 p-5">
+<p class="font-mono text-[11px] uppercase tracking-[0.16em] text-ambercore-amber mb-2">01 • Operator Input</p>
+<p class="text-sm text-slate-200 leading-relaxed" id="os-detail-input">
+                  Enterprise discovery transcripts, plant-floor walk-through notes, customer handbooks, support escalations, and raw lost-deal post-mortems straight from AEs and reliability leads.
+                </p>
+</div>
+<div aria-hidden="true" class="lg:col-span-1 flex items-center justify-center py-1 lg:py-0">
+<span class="font-mono text-ambercore-gold text-lg hidden lg:inline">→</span>
+<span class="font-mono text-ambercore-gold text-base lg:hidden">↓</span>
+</div>
+<!-- Step 2: Workflow -->
+<div class="lg:col-span-3 rounded-2xl bg-obsidian-950/85 border border-silicon-sky/25 p-5">
+<p class="font-mono text-[11px] uppercase tracking-[0.16em] text-silicon-sky mb-2">02 • AI-Assisted Workflow</p>
+<p class="text-sm text-slate-200 leading-relaxed" id="os-detail-workflow">
+                  Structured tagging and synthesis of verbatim buyer objections, OT vs. IT decision friction, and recurring value triggers—reviewed by PMM leadership so human commercial judgment filters every insight.
+                </p>
+</div>
+<div aria-hidden="true" class="lg:col-span-1 flex items-center justify-center py-1 lg:py-0">
+<span class="font-mono text-silicon-sky text-lg hidden lg:inline">→</span>
+<span class="font-mono text-silicon-sky text-base lg:hidden">↓</span>
+</div>
+<!-- Step 3: Commercial Output -->
+<div class="lg:col-span-3 rounded-2xl bg-obsidian-950/85 border border-emerald-400/30 p-5">
+<p class="font-mono text-[11px] uppercase tracking-[0.16em] text-emerald-300 mb-2">03 • Commercial Output</p>
+<p class="text-sm text-ivory font-medium leading-relaxed" id="os-detail-output">
+                  A living buyer-truth brief sent weekly to Product and Sales—eliminating blind spots, sharpening roadmap priorities, and lifting competitive win rates across long buying cycles.
+                </p>
+</div>
+</div>
+</div>
+</div>
+<!-- PART B: SELECTED FRAMEWORKS & EXECUTIVE PUBLICATIONS (3 INTERACTIVE CARDS) -->
+
+</div>
+</section>
+<div aria-hidden="true" class="horizon-seam"></div>
+<!-- ==================== 5. SECTION: EXPERIENCE TIMELINE (100% LOCKED CANONICAL DATA) ==================== -->
+<section class="relative py-20 sm:py-28 bg-obsidian-950 section-glow" id="experience">
+<div class="max-w-[1360px] mx-auto px-5 sm:px-8 lg:px-12">
+<!-- Section Header + Interactive Filter Bar -->
+<div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-12 reveal">
+<div>
+<p class="font-mono text-xs font-medium tracking-[0.2em] uppercase text-ambercore-gold mb-3">
+              Experience  •  Career Track Record
+            </p>
+<h2 class="font-display text-3xl sm:text-5xl font-bold tracking-[-0.025em] text-ivory">
+              Eighteen Years in the Arena.
+            </h2>
+</div>
+<!-- Filter Buttons + Details Toggle -->
+<div class="flex flex-wrap items-center gap-2">
+<div aria-label="Filter career roles" class="flex flex-wrap items-center gap-1.5 p-1 rounded-2xl bg-obsidian-850 border border-white/10" role="group">
+<button class="exp-filter-btn px-3.5 py-2 rounded-xl text-xs font-semibold bg-obsidian-750 text-ivory border border-white/15 transition-colors" data-exp-filter="all" type="button">
+                All Roles
+              </button>
+<button class="exp-filter-btn px-3.5 py-2 rounded-xl text-xs font-medium text-slate-400 hover:text-ivory border border-transparent transition-colors" data-exp-filter="ai-industrial" type="button">
+                AI &amp; Industrial
+              </button>
+<button class="exp-filter-btn px-3.5 py-2 rounded-xl text-xs font-medium text-slate-400 hover:text-ivory border border-transparent transition-colors" data-exp-filter="enterprise-scale" type="button">
+                Enterprise Scale
+              </button>
+<button class="exp-filter-btn px-3.5 py-2 rounded-xl text-xs font-medium text-slate-400 hover:text-ivory border border-transparent transition-colors" data-exp-filter="category-creation" type="button">
+                Category Creation
+              </button>
+</div>
+<button aria-pressed="true" class="px-3.5 py-2.5 rounded-xl text-xs font-mono text-slate-300 hover:text-ambercore-gold bg-obsidian-850 border border-white/10 hover:border-ambercore-amber/40 transition-colors" id="toggle-all-details" type="button">
+              Compact View
+            </button>
+</div>
+</div>
+<!-- Gradient Spine Timeline -->
+<div class="relative space-y-5" id="experience-list">
+<div aria-hidden="true" class="hidden sm:block absolute left-[7px] top-6 bottom-6 w-[2px] timeline-line opacity-60 rounded-full"></div>
+<!-- ROLE 1: Independent Consultant -->
+<article class="exp-card reveal relative sm:pl-10" data-tags="ai-industrial category-creation">
+<span aria-hidden="true" class="hidden sm:block absolute left-0 top-7 w-4 h-4 rounded-full bg-obsidian-950 border-2 border-ambercore-gold shadow-[0_0_14px_rgba(251,191,36,0.75)]"></span>
+<div class="exec-card rounded-2xl p-6 sm:p-7">
+<div class="flex flex-col md:flex-row md:items-baseline justify-between gap-2">
+<div>
+<h3 class="font-display text-lg sm:text-xl font-bold text-ivory">Executive Advisor — Product Marketing &amp; GTM Strategy</h3>
+<p class="text-sm sm:text-base text-ambercore-gold font-medium mt-0.5">Independent Consultant  •  Long Island, New York</p>
+</div>
+<div class="md:text-right shrink-0">
+<p class="font-mono text-xs font-semibold text-ivory">Jul 2023 – Present</p>
+</div>
+</div>
+<div class="mt-3">
+<span class="inline-block font-mono text-[11px] px-3 py-1 rounded-lg bg-obsidian-950/85 border border-ambercore-amber/25 text-slate-300">
+                  Physical AI • Industrial Autonomy • Executive Advisory
+                </span>
+</div>
+<div class="exp-details mt-4 pt-4 border-t border-white/10">
+<ul class="space-y-2.5 text-sm sm:text-[15px] text-slate-300 leading-relaxed">
+
+<li class="flex items-start gap-3">
+<span class="w-1.5 h-1.5 rounded-full bg-ambercore-gold mt-2 shrink-0"></span>
+<span>Architected the <em>Industrial Autonomy Stack</em> and <em>Sense → Reason → Act</em> commercialization frameworks uniting Product, Engineering, and Sales.</span>
+</li>
+
+</ul>
+</div>
+</div>
+</article>
+<!-- ROLE 2: UST Global -->
+<article class="exp-card reveal relative sm:pl-10" data-tags="ai-industrial enterprise-scale category-creation">
+<span aria-hidden="true" class="hidden sm:block absolute left-0 top-7 w-4 h-4 rounded-full bg-obsidian-950 border-2 border-ambercore-amber"></span>
+<div class="exec-card rounded-2xl p-6 sm:p-7">
+<div class="flex flex-col md:flex-row md:items-baseline justify-between gap-2">
+<div>
+<h3 class="font-display text-lg sm:text-xl font-bold text-ivory">Senior Director, Product Marketing</h3>
+<p class="text-sm sm:text-base text-ambercore-gold font-medium mt-0.5">UST Global  •  Aliso Viejo, CA</p>
+</div>
+<div class="md:text-right shrink-0">
+<p class="font-mono text-xs font-semibold text-ivory">Dec 2022 – Jun 2023</p>
+</div>
+</div>
+<div class="mt-3">
+<span class="inline-block font-mono text-[11px] px-3 py-1 rounded-lg bg-obsidian-950/85 border border-white/10 text-slate-300">Product Marketing • Go-to-Market Strategy</span>
+</div>
+<div class="exp-details mt-4 pt-4 border-t border-white/10">
+<ul class="space-y-2.5 text-sm sm:text-[15px] text-slate-300 leading-relaxed">
+
+
+
+<li>Product marketing and go-to-market leadership aligned to the role’s stated mandate.</li></ul>
+</div>
+</div>
+</article>
+<!-- ROLE 3: Uptake Technologies -->
+<article class="exp-card reveal relative sm:pl-10" data-tags="ai-industrial category-creation">
+<span aria-hidden="true" class="hidden sm:block absolute left-0 top-7 w-4 h-4 rounded-full bg-obsidian-950 border-2 border-silicon-sky"></span>
+<div class="exec-card rounded-2xl p-6 sm:p-7">
+<div class="flex flex-col md:flex-row md:items-baseline justify-between gap-2">
+<div>
+<h3 class="font-display text-lg sm:text-xl font-bold text-ivory">VP, Product Marketing — Process &amp; Manufacturing</h3>
+<p class="text-sm sm:text-base text-silicon-sky font-medium mt-0.5">Uptake Technologies  •  Chicago, IL</p>
+</div>
+<div class="md:text-right shrink-0">
+<p class="font-mono text-xs font-semibold text-ivory">Dec 2021 – Oct 2022</p>
+</div>
+</div>
+<div class="mt-3">
+<span class="inline-block font-mono text-[11px] px-3 py-1 rounded-lg bg-obsidian-950/85 border border-silicon-sky/25 text-slate-300">Product Marketing • Go-to-Market Strategy</span>
+</div>
+<div class="exp-details mt-4 pt-4 border-t border-white/10">
+<ul class="space-y-2.5 text-sm sm:text-[15px] text-slate-300 leading-relaxed">
+<li class="flex items-start gap-3">
+<span class="w-1.5 h-1.5 rounded-full bg-silicon-sky mt-2 shrink-0"></span>
+<span>Commercialized the OT/IT convergence narrative for predictive maintenance and asset performance management across heavy manufacturing and energy.</span>
+</li>
+
+
+</ul>
+</div>
+</div>
+</article>
+<!-- ROLE 4: Dell Technologies (Cyber Recovery & Data Protection) -->
+<article class="exp-card reveal relative sm:pl-10" data-tags="enterprise-scale ai-industrial">
+<span aria-hidden="true" class="hidden sm:block absolute left-0 top-7 w-4 h-4 rounded-full bg-obsidian-950 border-2 border-silicon-sky"></span>
+<div class="exec-card rounded-2xl p-6 sm:p-7">
+<div class="flex flex-col md:flex-row md:items-baseline justify-between gap-2">
+<div>
+<h3 class="font-display text-lg sm:text-xl font-bold text-ivory">Senior Director, Product Marketing — Cyber Recovery &amp; Data Protection</h3>
+<p class="text-sm sm:text-base text-silicon-sky font-medium mt-0.5">Dell Technologies  •  Boston, MA</p>
+</div>
+<div class="md:text-right shrink-0">
+<p class="font-mono text-xs font-semibold text-ivory">Jul 2018 – Nov 2021</p>
+</div>
+</div>
+<div class="mt-3">
+<span class="inline-block font-mono text-[11px] px-3 py-1 rounded-lg bg-obsidian-950/85 border border-silicon-sky/25 text-slate-300">Product Marketing • Go-to-Market Strategy</span>
+</div>
+<div class="exp-details mt-4 pt-4 border-t border-white/10"><p class="text-sm text-slate-300">Product marketing for enterprise cyber recovery and data protection.</p></div>
+</div>
+</article>
+<!-- ROLE 5: Dell Technologies (Partner & Channel) -->
+<article class="exp-card reveal relative sm:pl-10" data-tags="enterprise-scale">
+<span aria-hidden="true" class="hidden sm:block absolute left-0 top-7 w-4 h-4 rounded-full bg-obsidian-950 border-2 border-silicon-cyan"></span>
+<div class="exec-card rounded-2xl p-6 sm:p-7">
+<div class="flex flex-col md:flex-row md:items-baseline justify-between gap-2">
+<div>
+<h3 class="font-display text-lg sm:text-xl font-bold text-ivory">Senior Director, Product Marketing — Partner &amp; Channel</h3>
+<p class="text-sm sm:text-base text-silicon-sky font-medium mt-0.5">Dell Technologies  •  Boston, MA</p>
+</div>
+<div class="md:text-right shrink-0">
+<p class="font-mono text-xs font-semibold text-ivory">Jan 2016 – Jul 2018</p>
+</div>
+</div>
+<div class="mt-3">
+<span class="inline-block font-mono text-[11px] px-3 py-1 rounded-lg bg-obsidian-950/85 border border-white/10 text-slate-300">Product Marketing • Go-to-Market Strategy</span>
+</div>
+<div class="exp-details mt-4 pt-4 border-t border-white/10"><p class="text-sm text-slate-300">Lifecycle governance across 200+ partners, supporting consistent positioning and commercial execution.</p></div>
+</div>
+</article>
+<!-- ROLE 6: Schneider Electric (Intelligent Physical Operations) -->
+<article class="exp-card reveal relative sm:pl-10" data-tags="ai-industrial category-creation enterprise-scale">
+<span aria-hidden="true" class="hidden sm:block absolute left-0 top-7 w-4 h-4 rounded-full bg-obsidian-950 border-2 border-ambercore-amber"></span>
+<div class="exec-card rounded-2xl p-6 sm:p-7">
+<div class="flex flex-col md:flex-row md:items-baseline justify-between gap-2">
+<div>
+<h3 class="font-display text-lg sm:text-xl font-bold text-ivory">Senior Director, Product Marketing — Intelligent Physical Operations (Early IIoT)</h3>
+<p class="text-sm sm:text-base text-ambercore-amber font-medium mt-0.5">Schneider Electric  •  Boston, MA</p>
+</div>
+<div class="md:text-right shrink-0">
+<p class="font-mono text-xs font-semibold text-ivory">Jan 2012 – Dec 2015</p>
+</div>
+</div>
+<div class="mt-3">
+<span class="inline-block font-mono text-[11px] px-3 py-1 rounded-lg bg-obsidian-950/85 border border-ambercore-amber/25 text-slate-300">Product Marketing • Go-to-Market Strategy</span>
+</div>
+<div class="exp-details mt-4 pt-4 border-t border-white/10">
+<ul class="space-y-2.5 text-sm sm:text-[15px] text-slate-300 leading-relaxed">
+
+
+
+<li>Product marketing and go-to-market leadership aligned to the role’s stated mandate.</li></ul>
+</div>
+</div>
+</article>
+<!-- ROLE 7: Schneider Electric (DCIM) -->
+<article class="exp-card reveal relative sm:pl-10" data-tags="category-creation ai-industrial">
+<span aria-hidden="true" class="hidden sm:block absolute left-0 top-7 w-4 h-4 rounded-full bg-obsidian-950 border-2 border-ambercore-copper"></span>
+<div class="exec-card rounded-2xl p-6 sm:p-7">
+<div class="flex flex-col md:flex-row md:items-baseline justify-between gap-2">
+<div>
+<h3 class="font-display text-lg sm:text-xl font-bold text-ivory">Director, Product Marketing — Data Center Infrastructure Management (DCIM)</h3>
+<p class="text-sm sm:text-base text-ambercore-amber font-medium mt-0.5">Schneider Electric  •  Boston, MA</p>
+</div>
+<div class="md:text-right shrink-0">
+<p class="font-mono text-xs font-semibold text-ivory">Sep 2006 – Dec 2011</p>
+</div>
+</div>
+<div class="mt-3">
+<span class="inline-block font-mono text-[11px] px-3 py-1 rounded-lg bg-obsidian-950/85 border border-white/10 text-slate-300">Product Marketing • Go-to-Market Strategy</span>
+</div>
+<div class="exp-details mt-4 pt-4 border-t border-white/10">
+<ul class="space-y-2.5 text-sm sm:text-[15px] text-slate-300 leading-relaxed">
+
+
+
+<li>Product marketing and go-to-market leadership aligned to the role’s stated mandate.</li></ul>
+</div>
+</div>
+</article>
+</div>
+<!-- COMPACT CREDENTIALS BAR (EDUCATION / CERTIFICATIONS / LANGUAGES — ZERO MBA) -->
+<div class="reveal mt-12 grid grid-cols-1 md:grid-cols-3 gap-5">
+<!-- Education -->
+<div class="exec-card edge-amber rounded-2xl p-6">
+<h3 class="font-mono text-xs uppercase tracking-[0.18em] text-ambercore-gold mb-4">Education</h3>
+<div class="space-y-3.5 text-sm">
+<div>
+<p class="font-display font-bold text-ivory">Seton Hall University</p>
+<p class="text-slate-300 mt-0.5">M.A., Diplomacy &amp; International Relations</p>
+<p class="text-slate-300">M.A., Corporate &amp; Public Communications</p>
+</div>
+<div class="pt-3 border-t border-white/10">
+<p class="font-display font-bold text-ivory">University of Rhode Island</p>
+<p class="text-slate-300 mt-0.5">B.A., International Business &amp; Political Science</p>
+</div>
+</div>
+</div>
+<!-- Certifications -->
+<div class="exec-card edge-cyan rounded-2xl p-6">
+<h3 class="font-mono text-xs uppercase tracking-[0.18em] text-silicon-sky mb-4">Certifications</h3>
+<ul class="space-y-2 text-sm text-slate-300">
+<li><span class="text-ivory font-medium">Certified PMM</span> — PMA</li>
+<li><span class="text-ivory font-medium">Cloud AI Pro</span> — Oracle</li>
+<li><span class="text-ivory font-medium">Ethics in Generative AI</span> — Google</li>
+<li><span class="text-ivory font-medium">Social Media Analytics</span> — MIT</li>
+<li><span class="text-ivory font-medium">Product Marketing</span> — HubSpot</li>
+</ul>
+</div>
+<!-- Languages -->
+<div class="exec-card edge-gold rounded-2xl p-6 flex flex-col justify-between">
+<div>
+<h3 class="font-mono text-xs uppercase tracking-[0.18em] text-ambercore-gold mb-4">Languages</h3>
+<ul class="space-y-2 text-sm text-slate-300">
+<li class="flex items-center justify-between">
+<span class="text-ivory font-medium">English</span>
+<span class="font-mono text-xs text-ambercore-gold">Native</span>
+</li>
+<li class="flex items-center justify-between">
+<span class="text-ivory font-medium">Punjabi</span>
+<span class="font-mono text-xs text-ambercore-gold">Native</span>
+</li>
+<li class="flex items-center justify-between">
+<span class="text-ivory font-medium">Urdu</span>
+<span class="font-mono text-xs text-silicon-sky">Fluent</span>
+</li>
+<li class="flex items-center justify-between">
+<span class="text-ivory font-medium">Hindi</span>
+<span class="font-mono text-xs text-silicon-sky">Fluent</span>
+</li>
+</ul>
+</div>
+<p class="text-xs text-slate-400 pt-4 mt-4 border-t border-white/10">
+              Global executive experience across North America, EMEA, the Middle East, and South Asia.
+            </p>
+</div>
+</div>
+</div>
+</section><section class="relative py-20 sm:py-28 bg-obsidian-900 section-glow" id="thought-leadership"><div class="max-w-[1360px] mx-auto px-5 sm:px-8 lg:px-12"><div class="reveal">
+<div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-7">
+<div>
+<p class="font-mono text-xs uppercase tracking-[0.18em] text-silicon-sky mb-2">
+                Frameworks, Publications &amp; Private Briefings
+              </p>
+<h3 class="font-display text-2xl sm:text-3xl font-bold text-ivory">
+                Field-Tested IP &amp; Executive Teardowns.
+              </h3>
+</div>
+<p class="text-xs font-mono text-slate-400">Read executive summaries directly on-page</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+<!-- Card 1: Silicon Meets Steel -->
+<article class="exec-card edge-amber rounded-2xl p-6 sm:p-7 flex flex-col justify-between">
+<div>
+<span class="inline-block font-mono text-[10px] uppercase tracking-[0.16em] px-2.5 py-1 rounded-full bg-ambercore-amber/15 border border-ambercore-amber/35 text-ambercore-gold mb-4">
+                  Category Thesis
+                </span>
+<h4 class="font-display text-xl font-bold text-ivory mb-2.5">Silicon Meets Steel</h4>
+<p class="text-sm text-slate-300 leading-relaxed mb-6">Category thesis on Physical AI and why winning requires translating technical breakthroughs into plant-floor reliability and commercial value.</p>
+</div>
+<button class="inline-flex items-center gap-2 text-xs font-mono font-semibold uppercase tracking-wider text-ambercore-gold hover:text-ivory transition-colors self-start focus:outline-none focus-visible:ring-2 focus-visible:ring-ambercore-amber rounded" data-open-framework="silicon" type="button">
+<span>Read Executive Summary</span>
+<span aria-hidden="true">→</span>
+</button>
+</article>
+<!-- Card 2: Mastering a Product Launch -->
+<article class="exec-card edge-cyan rounded-2xl p-6 sm:p-7 flex flex-col justify-between">
+<div>
+<span class="inline-block font-mono text-[10px] uppercase tracking-[0.16em] px-2.5 py-1 rounded-full bg-silicon-sky/15 border border-silicon-sky/35 text-silicon-sky mb-4">
+                  Published Book • PMA 2023
+                </span>
+<h4 class="font-display text-xl font-bold text-ivory mb-2.5">Mastering a Product Launch</h4>
+<p class="text-sm text-slate-300 leading-relaxed mb-6">
+                  Contributing Author (Product Marketing Alliance, 2023). A repeatable enterprise launch architecture connecting positioning, cross-functional readiness, analyst briefing, and post-launch adoption.
+                </p>
+</div>
+<button class="inline-flex items-center gap-2 text-xs font-mono font-semibold uppercase tracking-wider text-silicon-sky hover:text-ivory transition-colors self-start focus:outline-none focus-visible:ring-2 focus-visible:ring-silicon-sky rounded" data-open-framework="launch" type="button">
+<span>Read Executive Summary</span>
+<span aria-hidden="true">→</span>
+</button>
+</article>
+<!-- Card 3: Private Executive Teardown (Play 2) -->
+<article class="exec-card edge-bridge rounded-2xl p-6 sm:p-7 flex flex-col justify-between border-ambercore-gold/30">
+<div>
+<span class="inline-block font-mono text-[10px] uppercase tracking-[0.16em] px-2.5 py-1 rounded-full bg-emerald-400/15 border border-emerald-400/35 text-emerald-300 mb-4">
+                  Private Briefing
+                </span>
+<h4 class="font-display text-xl font-bold text-ivory mb-2.5">Private Executive Teardown</h4>
+<p class="text-sm text-slate-300 leading-relaxed mb-6">
+                  Evaluating a new market or repositioning a complex industrial product? Request a private 3-point positioning diagnosis built specifically for your leadership team.
+                </p>
+</div>
+<button class="inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-ambercore-amber/15 border border-ambercore-amber/45 text-xs font-mono font-semibold uppercase tracking-wider text-ambercore-gold hover:bg-ambercore-amber hover:text-obsidian-950 transition-all self-start focus:outline-none focus-visible:ring-2 focus-visible:ring-ambercore-amber" data-open-email="Private Positioning Teardown" type="button">
+<span>Request Private Diagnosis</span>
+<span aria-hidden="true">→</span>
+</button>
+</article>
+</div>
+</div></div></section>
+<div aria-hidden="true" class="horizon-seam"></div>
+<!-- ==================== 6. SECTION: CONTACT & FOOTER ==================== -->
+<section class="relative py-20 sm:py-28 overflow-hidden bg-obsidian-850/45" id="contact">
+<!-- Warm Sunset Horizon Glow Along Footer Edge -->
+<div aria-hidden="true" class="pointer-events-none absolute inset-x-0 bottom-0 h-80 bg-[radial-gradient(ellipse_90%_65%_at_50%_100%,rgba(245,158,11,0.18)_0%,rgba(56,189,248,0.08)_45%,rgba(6,11,20,0)_78%)]"></div>
+<div class="relative z-10 max-w-[1360px] mx-auto px-5 sm:px-8 lg:px-12">
+<div class="reveal text-center max-w-3xl mx-auto mb-12">
+<p class="font-mono text-xs font-medium tracking-[0.2em] uppercase text-ambercore-gold mb-3">
+            Contact
+          </p>
+<h2 class="font-display text-3xl sm:text-5xl font-bold tracking-[-0.025em] text-ivory mb-5">
+            Building something real in Physical AI, industrial software, or enterprise technology? Let’s talk directly.
+          </h2>
+<p class="text-base sm:text-lg text-slate-300 font-light leading-relaxed">
+            Selectively exploring VP / Head of Product Marketing roles and high-impact advisory engagements. Based in New York — open to remote, hybrid, or right-fit on-site executive leadership.
+          </p>
+</div>
+<!-- 3-Icon Executive Contact Dock -->
+<div class="reveal grid grid-cols-1 md:grid-cols-3 gap-5 mb-8">
+<!-- 1. Direct Email -->
+<button class="exec-card edge-amber rounded-2xl p-7 text-left group focus:outline-none focus-visible:ring-2 focus-visible:ring-ambercore-amber" data-open-email="VP / Head of PMM Mandate" type="button">
+<div class="flex items-center justify-between mb-5">
+<span class="flex items-center justify-center w-12 h-12 rounded-2xl bg-gradient-to-br from-ambercore-copper/25 to-ambercore-amber/15 border border-ambercore-amber/40 text-ambercore-gold group-hover:scale-105 transition-transform">
+<svg aria-hidden="true" class="w-6 h-6" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24">
+<rect height="16" rx="2" width="20" x="2" y="4"></rect>
+<path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+</svg>
+</span>
+<span class="font-mono text-[10px] uppercase tracking-[0.14em] px-2.5 py-1 rounded-full bg-ambercore-amber/15 text-ambercore-gold border border-ambercore-amber/30">
+                Spam-Protected
+              </span>
+</div>
+<h3 class="font-display text-lg font-bold text-ivory group-hover:text-ambercore-gold transition-colors mb-1.5">Direct Email</h3>
+<p class="text-sm text-slate-300 leading-relaxed mb-5">
+              Human-verified contact channel. Unlock Muhammad’s direct email or send a pre-titled executive note.
+            </p>
+<span class="inline-flex items-center gap-1.5 font-mono text-xs font-semibold uppercase tracking-wider text-ambercore-gold">
+<span>Verify &amp; Unlock</span>
+<span aria-hidden="true">→</span>
+</span>
+</button>
+<!-- 2. LinkedIn -->
+<a class="exec-card edge-cyan rounded-2xl p-7 text-left group focus:outline-none focus-visible:ring-2 focus-visible:ring-silicon-sky block" href="https://linkedin.com/in/muhammad-yunas" rel="noopener noreferrer" target="_blank">
+<div class="flex items-center justify-between mb-5">
+<span class="flex items-center justify-center w-12 h-12 rounded-2xl bg-gradient-to-br from-silicon-cyan/25 to-silicon-sky/15 border border-silicon-sky/40 text-silicon-sky group-hover:scale-105 transition-transform">
+<svg aria-hidden="true" class="w-6 h-6" fill="currentColor" viewbox="0 0 24 24">
+<path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"></path>
+</svg>
+</span>
+<span class="font-mono text-[10px] uppercase tracking-[0.14em] px-2.5 py-1 rounded-full bg-silicon-sky/15 text-silicon-sky border border-silicon-sky/30">
+                Network
+              </span>
+</div>
+<h3 class="font-display text-lg font-bold text-ivory group-hover:text-silicon-sky transition-colors mb-1.5">LinkedIn</h3>
+<p class="text-sm text-slate-300 leading-relaxed mb-5">
+              Connect directly, review endorsements and recommendations, or send an executive message.
+            </p>
+<span class="inline-flex items-center gap-1.5 font-mono text-xs font-semibold uppercase tracking-wider text-silicon-sky">
+<span>Open Profile</span>
+<span aria-hidden="true">↗</span>
+</span>
+</a>
+<!-- 3. Ask My Brief -->
+<button class="exec-card edge-bridge rounded-2xl p-7 text-left group focus:outline-none focus-visible:ring-2 focus-visible:ring-emerald-400" data-open-brief="" type="button">
+<div class="flex items-center justify-between mb-5">
+<span class="flex items-center justify-center w-12 h-12 rounded-2xl bg-gradient-to-br from-emerald-500/20 to-silicon-cyan/20 border border-emerald-400/40 text-emerald-300 group-hover:scale-105 transition-transform">
+<svg aria-hidden="true" class="w-6 h-6" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24">
+<path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10"></path>
+<path d="m9 12 2 2 4-4"></path>
+</svg>
+</span>
+<span class="font-mono text-[10px] uppercase tracking-[0.14em] px-2.5 py-1 rounded-full bg-emerald-400/15 text-emerald-300 border border-emerald-400/30">
+                Guardrailed
+              </span>
+</div>
+<h3 class="font-display text-lg font-bold text-ivory group-hover:text-emerald-300 transition-colors mb-1.5">Ask My Brief</h3>
+<p class="text-sm text-slate-300 leading-relaxed mb-5">
+              Instant curated executive Q&amp;A grounded strictly in Muhammad’s documented career and playbooks.
+            </p>
+<span class="inline-flex items-center gap-1.5 font-mono text-xs font-semibold uppercase tracking-wider text-emerald-300">
+<span>Launch Brief</span>
+<span aria-hidden="true">→</span>
+</span>
+</button>
+</div>
+<!-- Clean Request Full Resume CTA (Routes strictly through Masked Email Modal) -->
+<div class="reveal flex justify-center">
+<button class="inline-flex items-center gap-2.5 px-6 py-3.5 rounded-2xl bg-obsidian-950/85 border border-ambercore-amber/40 hover:border-ambercore-gold text-sm font-medium text-slate-200 hover:text-ambercore-gold transition-all shadow-lg focus:outline-none focus-visible:ring-2 focus-visible:ring-ambercore-amber" data-open-email="Request Full Resume" type="button">
+<svg aria-hidden="true" class="w-4 h-4 text-ambercore-gold" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9" viewbox="0 0 24 24">
+<path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+<polyline points="14 2 14 8 20 8"></polyline>
+<line x1="16" x2="8" y1="13" y2="13"></line>
+<line x1="16" x2="8" y1="17" y2="17"></line>
+</svg>
+<span>Request Executive Résumé</span>
+</button>
+</div>
+</div>
+</section>
+</main>
+<!-- ==================== EXECUTIVE SIGNATURE FOOTER ==================== -->
+<footer class="border-t border-white/10 bg-obsidian-950 py-12">
+<div class="max-w-[1360px] mx-auto px-5 sm:px-8 lg:px-12 text-center space-y-3">
+<p class="font-display text-base sm:text-lg font-semibold tracking-wide text-ambercore-gold">
+        “Listen deeply. Clarify relentlessly. Execute decisively.”
+      </p>
+<p class="font-mono text-xs text-slate-400">
+        © 2026 Muhammad A. Yunas  •  Long Island, New York
+      </p>
+</div>
+</footer>
+<!-- ==================== MODAL 1: ANTI-SPAM MASKED EMAIL MODAL ==================== -->
+<div aria-labelledby="email-modal-title" aria-modal="true" class="fixed inset-0 z-50 hidden items-center justify-center p-4 sm:p-6" id="email-modal" role="dialog">
+<div class="absolute inset-0 bg-obsidian-950/80 backdrop-blur-md" id="email-modal-backdrop"></div>
+<div class="relative z-10 w-full max-w-lg rounded-3xl bg-obsidian-850 border border-white/15 shadow-2xl overflow-hidden edge-amber">
+<div class="p-6 sm:p-8">
+<div class="flex items-start justify-between gap-4 mb-5">
+<div>
+<p class="font-mono text-[11px] uppercase tracking-[0.18em] text-ambercore-gold mb-1">Anti-Spam Protected</p>
+<h3 class="font-display text-2xl font-bold text-ivory" id="email-modal-title">Direct Executive Email</h3>
+</div>
+<button aria-label="Close direct email modal" class="inline-flex items-center justify-center w-9 h-9 rounded-xl border border-white/10 text-slate-400 hover:text-ivory hover:bg-white/5 transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-ambercore-amber" id="close-email-modal" type="button">
+<svg aria-hidden="true" class="w-5 h-5" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.8" viewbox="0 0 24 24">
+<path d="M18 6 6 18"></path>
+<path d="m6 6 12 12"></path>
+</svg>
+</button>
+</div>
+<!-- Hidden CSS Honeypot Trap (Silently blocks automated form bots) -->
+<div aria-hidden="true" class="hp-shield">
+<label for="bot-trap-url">Company Website</label>
+<input autocomplete="off" id="bot-trap-url" name="company_website" tabindex="-1" type="text"/>
+</div>
+<!-- Topic Selector Pills -->
+<div class="mb-6">
+<p class="font-mono text-[11px] uppercase tracking-[0.16em] text-slate-400 mb-2.5">Select Conversation Topic</p>
+<div class="flex flex-wrap gap-2" id="topic-pills">
+<button class="topic-pill px-3.5 py-2 rounded-full text-xs font-medium border border-ambercore-amber bg-ambercore-amber/20 text-ambercore-gold transition-colors" data-topic="VP / Head of PMM Mandate" type="button">
+              VP / Head of PMM Mandate
+            </button>
+<button class="topic-pill px-3.5 py-2 rounded-full text-xs font-medium border border-white/15 bg-obsidian-950/75 text-slate-300 hover:border-ambercore-amber/55 hover:text-ivory transition-colors" data-topic="Executive Advisory" type="button">
+              Executive Advisory
+            </button>
+<button class="topic-pill px-3.5 py-2 rounded-full text-xs font-medium border border-white/15 bg-obsidian-950/75 text-slate-300 hover:border-ambercore-amber/55 hover:text-ivory transition-colors" data-topic="Request Full Resume" type="button">
+              Request Full Resume
+            </button>
+<button class="topic-pill px-3.5 py-2 rounded-full text-xs font-medium border border-white/15 bg-obsidian-950/75 text-slate-300 hover:border-ambercore-amber/55 hover:text-ivory transition-colors" data-topic="Private Positioning Teardown" type="button">
+              Private Positioning Teardown
+            </button>
+</div>
+</div>
+<!-- Step 1: 1-Click Human Verification -->
+<div class="rounded-2xl bg-obsidian-950/85 border border-white/10 p-5 text-center" id="verify-step">
+<p class="text-sm text-slate-300 leading-relaxed mb-4">
+            Email harvesting is blocked on this site. Click once below to verify you’re human and decode Muhammad’s direct address.
+          </p>
+<button class="w-full inline-flex items-center justify-center gap-2.5 px-5 py-3.5 rounded-xl bg-gradient-to-r from-ambercore-copper via-ambercore-amber to-ambercore-gold text-obsidian-950 font-display text-sm font-bold hover:brightness-110 transition-all shadow-[0_10px_28px_-10px_rgba(245,158,11,0.75)] focus:outline-none focus-visible:ring-2 focus-visible:ring-ambercore-gold" id="human-verify-btn" type="button">
+<svg aria-hidden="true" class="w-4 h-4" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" viewbox="0 0 24 24">
+<path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10"></path>
+<path d="m9 12 2 2 4-4"></path>
+</svg>
+<span>Verify Human &amp; Reveal Email</span>
+</button>
+</div>
+<!-- Step 2: Runtime-Decoded Email + Actions -->
+<div class="hidden rounded-2xl bg-obsidian-950/90 border border-emerald-400/35 p-5" id="unlocked-step">
+<div class="flex items-center justify-between gap-2 mb-3">
+<span class="inline-flex items-center gap-1.5 font-mono text-[11px] uppercase tracking-wider text-emerald-300">
+<span class="w-2 h-2 rounded-full bg-emerald-400"></span>
+              Verified Human Access
+            </span>
+<span class="hidden font-mono text-[11px] text-ambercore-gold" id="copy-toast">Copied!</span>
+</div>
+<div class="px-4 py-3 rounded-xl bg-obsidian-850 border border-white/10 font-mono text-sm sm:text-base text-ivory text-center select-all mb-4" id="decoded-email-display"></div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+<button class="inline-flex items-center justify-center gap-2 px-4 py-3 rounded-xl border border-white/15 bg-obsidian-800 text-ivory text-sm font-medium hover:border-ambercore-amber/60 hover:text-ambercore-gold transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-ambercore-amber" id="copy-decoded-btn" type="button">
+<svg aria-hidden="true" class="w-4 h-4" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24">
+<rect height="14" rx="2" ry="2" width="14" x="8" y="8"></rect>
+<path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"></path>
+</svg>
+<span id="copy-decoded-label">Copy Email</span>
+</button>
+<button class="inline-flex items-center justify-center gap-2 px-4 py-3 rounded-xl bg-gradient-to-r from-ambercore-amber to-ambercore-gold text-obsidian-950 text-sm font-bold hover:brightness-110 transition-all focus:outline-none focus-visible:ring-2 focus-visible:ring-ambercore-gold" id="launch-mail-btn" type="button">
+<svg aria-hidden="true" class="w-4 h-4" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24">
+<path d="m22 2-7 20-4-9-9-4Z"></path>
+<path d="M22 2 11 13"></path>
+</svg>
+<span>Open in Mail App</span>
+</button>
+</div>
+</div>
+<p class="mt-5 pt-4 border-t border-white/10 text-center text-xs text-slate-400">
+          Zero plaintext email in source code • Protected against automated scrapers
+        </p>
+</div>
+</div>
+</div>
+<!-- ==================== DRAWER 2: GUARDRAILED "ASK MY BRIEF" SLIDE-OVER DRAWER ==================== -->
+<div aria-labelledby="brief-drawer-title" aria-modal="true" class="fixed inset-0 z-50 hidden" id="brief-drawer" role="dialog">
+<div class="absolute inset-0 bg-obsidian-950/75 backdrop-blur-sm" id="brief-drawer-backdrop"></div>
+<div class="drawer-sheet absolute right-0 top-0 bottom-0 w-full max-w-md bg-obsidian-850 border-l border-white/15 shadow-2xl flex flex-col">
+<!-- Drawer Header -->
+<div class="px-5 py-4 border-b border-white/10 bg-obsidian-950/85 flex items-center justify-between gap-3 shrink-0">
+<div>
+<div class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-emerald-400/15 border border-emerald-400/35 text-emerald-300 font-mono text-[10px] uppercase tracking-wider mb-1.5">
+<svg aria-hidden="true" class="w-3 h-3" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" viewbox="0 0 24 24">
+<path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10"></path>
+<path d="m9 12 2 2 4-4"></path>
+</svg>
+<span>Curated Executive Brief</span>
+</div>
+<h3 class="font-display text-lg font-bold text-ivory" id="brief-drawer-title">Ask My Brief</h3>
+</div>
+<button aria-label="Close Ask My Brief drawer" class="inline-flex items-center justify-center w-9 h-9 rounded-xl border border-white/10 text-slate-400 hover:text-ivory hover:bg-white/5 transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-emerald-400" id="close-brief-drawer" type="button">
+<svg aria-hidden="true" class="w-5 h-5" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.8" viewbox="0 0 24 24">
+<path d="M18 6 6 18"></path>
+<path d="m6 6 12 12"></path>
+</svg>
+</button>
+</div>
+<!-- Conversation Feed -->
+<div class="custom-scroll flex-1 overflow-y-auto px-5 py-5 space-y-4" id="brief-messages">
+<div class="rounded-2xl rounded-tl-sm bg-obsidian-950/85 border border-white/10 p-4 text-sm text-slate-200 leading-relaxed">
+<p class="font-display font-bold text-ivory mb-1">60-Second Executive Screen</p>
+<p>
+            Ask anything about Muhammad’s career record, OT/IT translation playbook, first-90-day PMM build, or executive availability. Answers are curated summaries of the career record.
+          </p>
+</div>
+<!-- 6 One-Click Prompt Chips -->
+<div>
+<p class="font-mono text-[10px] uppercase tracking-[0.16em] text-slate-400 mb-2.5">Suggested Questions</p>
+<div class="flex flex-wrap gap-2">
+<button class="brief-chip text-left text-xs px-3 py-2 rounded-xl bg-obsidian-800 border border-ambercore-amber/30 text-slate-200 hover:border-ambercore-gold hover:text-ambercore-gold transition-colors" type="button">
+              How does he approach sales enablement?
+            </button>
+<button class="brief-chip text-left text-xs px-3 py-2 rounded-xl bg-obsidian-800 border border-silicon-sky/30 text-slate-200 hover:border-silicon-sky hover:text-silicon-sky transition-colors" type="button">
+              What is his first-90-day PMM playbook?
+            </button>
+<button class="brief-chip text-left text-xs px-3 py-2 rounded-xl bg-obsidian-800 border border-emerald-400/30 text-slate-200 hover:border-emerald-300 hover:text-emerald-300 transition-colors" type="button">
+              How does he bridge OT &amp; IT buyers?
+            </button>
+<button class="brief-chip text-left text-xs px-3 py-2 rounded-xl bg-obsidian-800 border border-silicon-sky/30 text-slate-200 hover:border-silicon-sky hover:text-silicon-sky transition-colors" type="button">
+              Tell me about Dell’s partner lifecycle governance.
+            </button>
+<button class="brief-chip text-left text-xs px-3 py-2 rounded-xl bg-obsidian-800 border border-ambercore-amber/30 text-slate-200 hover:border-ambercore-gold hover:text-ambercore-gold transition-colors" type="button">
+              How did Schneider hit 0 → 30% share?
+            </button>
+<button class="brief-chip text-left text-xs px-3 py-2 rounded-xl bg-obsidian-800 border border-ambercore-gold/30 text-slate-200 hover:border-ambercore-gold hover:text-ambercore-gold transition-colors" type="button">
+              How do I request his full resume?
+            </button>
+</div>
+</div>
+</div>
+<!-- Direct Action Strip -->
+<div class="px-5 py-3 bg-obsidian-950/65 border-t border-white/10 flex items-center justify-between gap-2 shrink-0">
+<span class="text-xs text-slate-400">Want the full resume or a direct call?</span>
+<button class="text-xs font-mono font-semibold text-ambercore-gold hover:text-ivory px-3 py-1.5 rounded-lg border border-ambercore-amber/35 bg-ambercore-amber/10 transition-colors" id="brief-open-email-btn" type="button">
+          Direct Email →
+        </button>
+</div>
+<!-- Free-Text Question Form -->
+<form autocomplete="off" class="p-4 border-t border-white/10 bg-obsidian-950/90 flex items-center gap-2 shrink-0" id="brief-form">
+<label class="sr-only" for="brief-input">Ask a question about Muhammad's career</label>
+<input class="flex-1 px-4 py-2.5 rounded-xl bg-obsidian-850 border border-white/15 text-sm text-ivory placeholder-slate-400 focus:outline-none focus:border-silicon-sky focus:ring-1 focus:ring-silicon-sky" id="brief-input" maxlength="160" placeholder="Ask about 90-day plan, Dell, UST, leadership..." type="text"/>
+<button aria-label="Send question" class="inline-flex items-center justify-center w-10 h-10 rounded-xl bg-gradient-to-r from-ambercore-amber to-silicon-sky text-obsidian-950 font-bold hover:brightness-110 transition-all shrink-0 focus:outline-none focus-visible:ring-2 focus-visible:ring-silicon-sky" type="submit">
+<svg aria-hidden="true" class="w-4 h-4" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" viewbox="0 0 24 24">
+<path d="M5 12h14"></path>
+<path d="m12 5 7 7-7 7"></path>
+</svg>
+</button>
+</form>
+</div>
+</div>
+<!-- ==================== MODAL 3: FRAMEWORK & PUBLICATION PREVIEW MODAL ==================== -->
+<div aria-labelledby="framework-modal-title" aria-modal="true" class="fixed inset-0 z-50 hidden items-center justify-center p-4 sm:p-6" id="framework-modal" role="dialog">
+<div class="absolute inset-0 bg-obsidian-950/80 backdrop-blur-md" id="framework-modal-backdrop"></div>
+<div class="relative z-10 w-full max-w-2xl rounded-3xl bg-obsidian-850 border border-white/15 shadow-2xl overflow-hidden edge-bridge max-h-[88vh] flex flex-col">
+<div class="p-6 sm:p-8 border-b border-white/10 flex items-start justify-between gap-4 shrink-0">
+<div>
+<p class="font-mono text-[11px] uppercase tracking-[0.18em] text-ambercore-gold mb-1" id="framework-modal-tag">Executive Brief</p>
+<h3 class="font-display text-2xl font-bold text-ivory" id="framework-modal-title">Framework Summary</h3>
+</div>
+<button aria-label="Close framework summary modal" class="inline-flex items-center justify-center w-9 h-9 rounded-xl border border-white/10 text-slate-400 hover:text-ivory hover:bg-white/5 transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-ambercore-amber shrink-0" id="close-framework-modal" type="button">
+<svg aria-hidden="true" class="w-5 h-5" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.8" viewbox="0 0 24 24">
+<path d="M18 6 6 18"></path>
+<path d="m6 6 12 12"></path>
+</svg>
+</button>
+</div>
+<div class="custom-scroll p-6 sm:p-8 overflow-y-auto space-y-5 text-sm sm:text-base text-slate-300 leading-relaxed" id="framework-modal-body"></div>
+<div class="px-6 sm:px-8 py-4 border-t border-white/10 bg-obsidian-950/75 flex flex-wrap items-center justify-between gap-3 shrink-0">
+<span class="text-xs text-slate-400">Want to discuss applying this framework to your product?</span>
+<button class="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-ambercore-amber/15 border border-ambercore-amber/40 text-xs font-mono font-semibold uppercase tracking-wider text-ambercore-gold hover:bg-ambercore-amber hover:text-obsidian-950 transition-colors" id="framework-discuss-btn" type="button">
+<span>Start a Conversation →</span>
+</button>
+</div>
+</div>
+</div>
+<!-- ==================== SELF-CONTAINED VANILLA JAVASCRIPT ==================== -->
+<script>
+    (function () {
+      'use strict';
+
+      /* =======================================================================
+       * 1. FULL-BLEED "CORONA SUNSET HORIZON" + OCEAN + CYAN PRECISION CANVAS
+       *    Spans 100% viewport width on ultra-wide monitors and mobile phones.
+       * ======================================================================= */
+      const canvas = document.getElementById('horizon-canvas');
+      const heroSection = document.getElementById('hero-section');
+      const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+
+      let ctx = null;
+      let width = 0;
+      let height = 0;
+      let nodes = [];
+      let motes = [];
+      let rafId = null;
+      let mouseTX = 0.5;
+      let mouseTY = 0.5;
+      let mouseCX = 0.5;
+      let mouseCY = 0.5;
+
+      function seedParticles() {
+        nodes = [];
+        const nodeCount = width < 640 ? 12 : 22;
+        for (let i = 0; i < nodeCount; i++) {
+          nodes.push({
+            x: 0.03 + Math.random() * 0.46,
+            y: 0.06 + Math.random() * 0.5,
+            r: 1.2 + Math.random() * 1.4,
+            phase: Math.random() * Math.PI * 2,
+            speed: 0.6 + Math.random() * 0.9
+          });
+        }
+
+        motes = [];
+        const moteCount = width < 640 ? 28 : 54;
+        for (let j = 0; j < moteCount; j++) {
+          motes.push({
+            x: Math.random(),
+            y: Math.random() * 0.66,
+            r: 0.6 + Math.random() * 1.6,
+            vx: (Math.random() - 0.5) * 0.00006,
+            vy: -0.00003 - Math.random() * 0.00007,
+            alpha: 0.18 + Math.random() * 0.42,
+            phase: Math.random() * Math.PI * 2,
+            warm: j % 3 !== 0
+          });
+        }
+      }
+
+      function resizeCanvas() {
+        if (!canvas || !heroSection) return;
+        try {
+          const rect = heroSection.getBoundingClientRect();
+          const dpr = Math.min(window.devicePixelRatio || 1, 2);
+          width = Math.max(rect.width, 320);
+          height = Math.max(rect.height, 560);
+          canvas.width = Math.floor(width * dpr);
+          canvas.height = Math.floor(height * dpr);
+          canvas.style.width = width + 'px';
+          canvas.style.height = height + 'px';
+          ctx = canvas.getContext('2d');
+          if (ctx) ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+          seedParticles();
+          drawHorizon(performance.now());
+        } catch (err) {}
+      }
+
+      function drawHorizon(now) {
+        if (!ctx || !width || !height) return;
+        const t = now * 0.001;
+
+        mouseCX += (mouseTX - mouseCX) * 0.035;
+        mouseCY += (mouseTY - mouseCY) * 0.035;
+        const px = (mouseCX - 0.5) * 24;
+        const py = (mouseCY - 0.5) * 12;
+
+        const horizonY = height * 0.67 + py * 0.25;
+        const sunX = width * 0.64 + px * 0.7;
+
+        // A. Deep Midnight Slate Sky -> Burnt Copper -> Golden Amber -> Warm Rose-Gold Horizon
+        const skyGrad = ctx.createLinearGradient(0, 0, 0, horizonY);
+        skyGrad.addColorStop(0.0, '#060B14');
+        skyGrad.addColorStop(0.4, '#0B1629');
+        skyGrad.addColorStop(0.68, '#1B2841');
+        skyGrad.addColorStop(0.84, '#5A2B26');
+        skyGrad.addColorStop(0.94, '#B45309');
+        skyGrad.addColorStop(1.0, '#F59E0B');
+        ctx.fillStyle = skyGrad;
+        ctx.fillRect(0, 0, width, horizonY + 2);
+
+        // B. Edge-to-Edge Rose-Gold & Amber Atmospheric Horizon Haze (Fills 100% of Widescreen)
+        const hazeGrad = ctx.createLinearGradient(0, horizonY - height * 0.26, 0, horizonY);
+        hazeGrad.addColorStop(0.0, 'rgba(253, 164, 175, 0)');
+        hazeGrad.addColorStop(0.55, 'rgba(251, 146, 60, 0.14)');
+        hazeGrad.addColorStop(0.82, 'rgba(253, 164, 175, 0.2)');
+        hazeGrad.addColorStop(1.0, 'rgba(251, 191, 36, 0.34)');
+        ctx.fillStyle = hazeGrad;
+        ctx.fillRect(0, horizonY - height * 0.26, width, height * 0.26);
+
+        // C. Upper-Left Silicon Cyan Ambient Glow (Balances Warm Right Horizon)
+        const leftCyan = ctx.createRadialGradient(
+          width * 0.14 - px * 0.35,
+          height * 0.2,
+          10,
+          width * 0.14 - px * 0.35,
+          height * 0.2,
+          Math.max(width, height) * 0.48
+        );
+        leftCyan.addColorStop(0, 'rgba(56, 189, 248, 0.16)');
+        leftCyan.addColorStop(0.5, 'rgba(6, 182, 212, 0.05)');
+        leftCyan.addColorStop(1, 'rgba(6, 11, 20, 0)');
+        ctx.fillStyle = leftCyan;
+        ctx.fillRect(0, 0, width, horizonY);
+
+        // D. Luminous Corona Sunset Radiance
+        const sunAura = ctx.createRadialGradient(
+          sunX, horizonY, 8,
+          sunX, horizonY, Math.max(width * 0.54, 380)
+        );
+        sunAura.addColorStop(0.0, 'rgba(255, 251, 235, 0.85)');
+        sunAura.addColorStop(0.14, 'rgba(251, 191, 36, 0.52)');
+        sunAura.addColorStop(0.32, 'rgba(245, 158, 11, 0.26)');
+        sunAura.addColorStop(0.55, 'rgba(234, 88, 12, 0.11)');
+        sunAura.addColorStop(1.0, 'rgba(6, 11, 20, 0)');
+        ctx.fillStyle = sunAura;
+        ctx.fillRect(0, 0, width, horizonY + 120);
+
+        // Soft Sun Disc Clipped Above Horizon
+        const sunRadius = Math.min(width, height) * 0.075;
+        ctx.save();
+        ctx.beginPath();
+        ctx.rect(0, 0, width, horizonY);
+        ctx.clip();
+        const disc = ctx.createRadialGradient(sunX, horizonY, 2, sunX, horizonY, sunRadius);
+        disc.addColorStop(0, 'rgba(255, 253, 240, 0.96)');
+        disc.addColorStop(0.6, 'rgba(251, 191, 36, 0.72)');
+        disc.addColorStop(1, 'rgba(245, 158, 11, 0)');
+        ctx.fillStyle = disc;
+        ctx.beginPath();
+        ctx.arc(sunX, horizonY, sunRadius, 0, Math.PI * 2);
+        ctx.fill();
+        ctx.restore();
+
+        // E. Ultra-Delicate Upper-Left Cyan Architectural Drafting Grid & Precision Nodes
+        ctx.save();
+        const gridW = width * 0.56;
+        const gridH = horizonY * 0.92;
+        const spacing = width < 640 ? 48 : 68;
+        const offsetX = (px * 0.3) % spacing;
+
+        ctx.lineWidth = 1;
+        for (let gx = offsetX; gx < gridW; gx += spacing) {
+          const fadeX = Math.max(0, 1 - gx / gridW);
+          ctx.strokeStyle = 'rgba(56, 189, 248, ' + (0.075 * fadeX).toFixed(4) + ')';
+          ctx.beginPath();
+          ctx.moveTo(gx, 0);
+          ctx.lineTo(gx, gridH);
+          ctx.stroke();
+        }
+        for (let gy = spacing; gy < gridH; gy += spacing) {
+          const fadeY = Math.max(0, 1 - gy / gridH);
+          const rowGrad = ctx.createLinearGradient(0, gy, gridW, gy);
+          rowGrad.addColorStop(0, 'rgba(56, 189, 248, ' + (0.08 * fadeY).toFixed(4) + ')');
+          rowGrad.addColorStop(1, 'rgba(56, 189, 248, 0)');
+          ctx.strokeStyle = rowGrad;
+          ctx.beginPath();
+          ctx.moveTo(0, gy);
+          ctx.lineTo(gridW, gy);
+          ctx.stroke();
+        }
+
+        // Precision Cyan Connecting Lines & Pulsing Nodes in Upper-Left
+        for (let n = 0; n < nodes.length; n++) {
+          const nd = nodes[n];
+          const nx = nd.x * width + px * 0.4;
+          const ny = nd.y * height + py * 0.25;
+          const pulse = reducedMotion.matches ? 0.6 : 0.35 + 0.65 * (0.5 + 0.5 * Math.sin(t * nd.speed + nd.phase));
+
+          for (let k = n + 1; k < nodes.length; k++) {
+            const nd2 = nodes[k];
+            const nx2 = nd2.x * width + px * 0.4;
+            const ny2 = nd2.y * height + py * 0.25;
+            const dist = Math.hypot(nx2 - nx, ny2 - ny);
+            if (dist < (width < 640 ? 95 : 150)) {
+              ctx.strokeStyle = 'rgba(56, 189, 248, ' + ((1 - dist / 155) * 0.12).toFixed(4) + ')';
+              ctx.beginPath();
+              ctx.moveTo(nx, ny);
+              ctx.lineTo(nx2, ny2);
+              ctx.stroke();
+            }
+          }
+
+          ctx.beginPath();
+          ctx.arc(nx, ny, nd.r, 0, Math.PI * 2);
+          ctx.fillStyle = 'rgba(56, 189, 248, ' + (0.45 * pulse).toFixed(3) + ')';
+          ctx.fill();
+        }
+        ctx.restore();
+
+        // F. Calm Twilight Ocean Water Base (Bottom Third)
+        const waterH = height - horizonY;
+        const waterGrad = ctx.createLinearGradient(0, horizonY, 0, height);
+        waterGrad.addColorStop(0.0, '#241F2B');
+        waterGrad.addColorStop(0.22, '#0E1728');
+        waterGrad.addColorStop(0.6, '#08101E');
+        waterGrad.addColorStop(1.0, '#060B14');
+        ctx.fillStyle = waterGrad;
+        ctx.fillRect(0, horizonY, width, waterH);
+
+        // G. Full-Width Luminous Horizon Seam
+        const seam = ctx.createLinearGradient(0, horizonY, width, horizonY);
+        seam.addColorStop(0.0, 'rgba(56, 189, 248, 0.32)');
+        seam.addColorStop(0.32, 'rgba(245, 158, 11, 0.62)');
+        seam.addColorStop(0.64, 'rgba(255, 251, 235, 0.92)');
+        seam.addColorStop(1.0, 'rgba(253, 164, 175, 0.42)');
+        ctx.strokeStyle = seam;
+        ctx.lineWidth = 1.5;
+        ctx.beginPath();
+        ctx.moveTo(0, horizonY);
+        ctx.lineTo(width, horizonY);
+        ctx.stroke();
+
+        // H. Edge-to-Edge Fluid Shimmering Amber Water Reflections
+        const rows = 38;
+        for (let i = 0; i < rows; i++) {
+          const ratio = i / rows;
+          const y = horizonY + 4 + Math.pow(ratio, 1.38) * (waterH - 10);
+          const wave = reducedMotion.matches ? 0 : Math.sin(t * 0.8 + i * 0.58) * (14 + ratio * 26);
+          const barH = 1 + ratio * 1.9;
+
+          // Broad ambient edge-to-edge horizon sheen across the full width
+          const wideAlpha = (1 - ratio) * 0.14;
+          const wideGrad = ctx.createLinearGradient(0, y, width, y);
+          wideGrad.addColorStop(0.0, 'rgba(245, 158, 11, ' + (wideAlpha * 0.4).toFixed(3) + ')');
+          wideGrad.addColorStop(0.45, 'rgba(251, 191, 36, ' + wideAlpha.toFixed(3) + ')');
+          wideGrad.addColorStop(0.65, 'rgba(253, 164, 175, ' + (wideAlpha * 0.9).toFixed(3) + ')');
+          wideGrad.addColorStop(1.0, 'rgba(234, 88, 12, ' + (wideAlpha * 0.45).toFixed(3) + ')');
+          ctx.fillStyle = wideGrad;
+          ctx.fillRect(0, y, width, barH);
+
+          // Focused bright golden-amber solar shimmer column
+          const spread = (width * 0.06 + ratio * width * 0.28) * (0.88 + 0.18 * Math.cos(t * 0.55 + i));
+          const coreAlpha = (1 - ratio) * 0.36;
+          const coreGrad = ctx.createLinearGradient(sunX - spread + wave, y, sunX + spread + wave, y);
+          coreGrad.addColorStop(0, 'rgba(234, 88, 12, 0)');
+          coreGrad.addColorStop(0.3, 'rgba(245, 158, 11, ' + (coreAlpha * 0.7).toFixed(3) + ')');
+          coreGrad.addColorStop(0.5, 'rgba(254, 243, 199, ' + coreAlpha.toFixed(3) + ')');
+          coreGrad.addColorStop(0.7, 'rgba(245, 158, 11, ' + (coreAlpha * 0.7).toFixed(3) + ')');
+          coreGrad.addColorStop(1, 'rgba(234, 88, 12, 0)');
+          ctx.fillStyle = coreGrad;
+          ctx.fillRect(sunX - spread + wave, y, spread * 2, barH);
+        }
+
+        // I. Subtle Floating Atmospheric Light Motes
+        for (let m = 0; m < motes.length; m++) {
+          const mt = motes[m];
+          if (!reducedMotion.matches) {
+            mt.x += mt.vx;
+            mt.y += mt.vy;
+            if (mt.y < -0.02) { mt.y = 0.65; mt.x = Math.random(); }
+            if (mt.x < 0) mt.x = 1;
+            if (mt.x > 1) mt.x = 0;
+          }
+          const pulse = 0.55 + 0.45 * Math.sin(t * 1.2 + mt.phase);
+          const mx = mt.x * width + px * 0.45;
+          const my = mt.y * height + py * 0.25;
+          ctx.beginPath();
+          ctx.arc(mx, my, mt.r, 0, Math.PI * 2);
+          ctx.fillStyle = mt.warm
+            ? 'rgba(251, 191, 36, ' + (mt.alpha * pulse).toFixed(3) + ')'
+            : 'rgba(56, 189, 248, ' + (mt.alpha * pulse * 0.85).toFixed(3) + ')';
+          ctx.fill();
+        }
+      }
+
+      function animateHorizon(now) {
+        drawHorizon(now);
+        if (!reducedMotion.matches) {
+          rafId = window.requestAnimationFrame(animateHorizon);
+        }
+      }
+
+      if (heroSection) {
+        heroSection.addEventListener('mousemove', function (e) {
+          const rect = heroSection.getBoundingClientRect();
+          if (rect.width > 0 && rect.height > 0) {
+            mouseTX = (e.clientX - rect.left) / rect.width;
+            mouseTY = (e.clientY - rect.top) / rect.height;
+          }
+        });
+      }
+
+      window.addEventListener('resize', resizeCanvas);
+      window.onload = function () {
+        resizeCanvas();
+        if (!reducedMotion.matches) {
+          rafId = window.requestAnimationFrame(animateHorizon);
+        }
+      };
+
+      /* =======================================================================
+       * 2. MOBILE NAVIGATION DRAWER
+       * ======================================================================= */
+      const mobileBtn = document.getElementById('mobile-menu-btn');
+      const mobileMenu = document.getElementById('mobile-menu');
+      const menuOpenIcon = document.getElementById('menu-icon-open');
+      const menuCloseIcon = document.getElementById('menu-icon-close');
+
+      function setMobileMenu(open) {
+        if (!mobileBtn || !mobileMenu) return;
+        mobileBtn.setAttribute('aria-expanded', String(open));
+        mobileMenu.classList.toggle('hidden', !open);
+        if (menuOpenIcon) menuOpenIcon.classList.toggle('hidden', open);
+        if (menuCloseIcon) menuCloseIcon.classList.toggle('hidden', !open);
+      }
+
+      if (mobileBtn) {
+        mobileBtn.addEventListener('click', function () {
+          setMobileMenu(mobileBtn.getAttribute('aria-expanded') !== 'true');
+        });
+      }
+      document.querySelectorAll('.mobile-nav-link').forEach(function (link) {
+        link.addEventListener('click', function () { setMobileMenu(false); });
+      });
+
+      /* =======================================================================
+       * 3. SECTION 2: INTERACTIVE 3-LENS STAKEHOLDER SWITCHER (OT / IT / P&L)
+       * ======================================================================= */
+      const lensTabs = Array.from(document.querySelectorAll('.lens-tab'));
+      const lensShell = document.getElementById('lens-shell');
+      const lensPanels = {
+        ot: document.getElementById('panel-ot'),
+        it: document.getElementById('panel-it'),
+        exec: document.getElementById('panel-exec')
+      };
+
+      const lensConfig = {
+        ot: {
+          edge: 'edge-amber',
+          active: ['bg-ambercore-amber/15', 'text-ambercore-gold', 'border-ambercore-amber/55', 'font-semibold', 'shadow-[0_0_22px_-8px_rgba(245,158,11,0.65)]']
+        },
+        it: {
+          edge: 'edge-cyan',
+          active: ['bg-silicon-sky/15', 'text-silicon-sky', 'border-silicon-sky/55', 'font-semibold', 'shadow-[0_0_22px_-8px_rgba(56,189,248,0.65)]']
+        },
+        exec: {
+          edge: 'edge-gold',
+          active: ['bg-ambercore-gold/15', 'text-ambercore-gold', 'border-ambercore-gold/55', 'font-semibold', 'shadow-[0_0_22px_-8px_rgba(251,191,36,0.65)]']
+        }
+      };
+
+      const allLensActive = []
+        .concat(lensConfig.ot.active)
+        .concat(lensConfig.it.active)
+        .concat(lensConfig.exec.active);
+
+      function selectLens(key) {
+        if (!lensConfig[key]) return;
+        if (lensShell) {
+          lensShell.classList.remove('edge-amber', 'edge-cyan', 'edge-gold');
+          lensShell.classList.add(lensConfig[key].edge);
+        }
+        lensTabs.forEach(function (tab) {
+          const isMatch = tab.dataset.lens === key;
+          tab.setAttribute('aria-selected', String(isMatch));
+          allLensActive.forEach(function (cls) { tab.classList.remove(cls); });
+          if (isMatch) {
+            tab.classList.remove('border-transparent', 'text-slate-300', 'font-medium');
+            lensConfig[key].active.forEach(function (cls) { tab.classList.add(cls); });
+          } else {
+            tab.classList.add('border-transparent', 'text-slate-300', 'font-medium');
+          }
+        });
+        Object.keys(lensPanels).forEach(function (k) {
+          if (lensPanels[k]) lensPanels[k].classList.toggle('hidden', k !== key);
+        });
+      }
+
+      lensTabs.forEach(function (tab, idx) {
+        tab.addEventListener('click', function () { selectLens(tab.dataset.lens); });
+        tab.addEventListener('keydown', function (e) {
+          if (e.key === 'ArrowRight' || e.key === 'ArrowDown') {
+            e.preventDefault();
+            const next = lensTabs[(idx + 1) % lensTabs.length];
+            next.focus();
+            selectLens(next.dataset.lens);
+          } else if (e.key === 'ArrowLeft' || e.key === 'ArrowUp') {
+            e.preventDefault();
+            const prev = lensTabs[(idx - 1 + lensTabs.length) % lensTabs.length];
+            prev.focus();
+            selectLens(prev.dataset.lens);
+          }
+        });
+      });
+
+      /* =======================================================================
+       * 4. SECTION 4: INTERACTIVE 4-PILLAR PMM OPERATING SYSTEM
+       * ======================================================================= */
+      const OS_PILLARS = {
+        synthesis: {
+          kicker: 'Pillar 01 • System Flow',
+          title: 'Win/Loss & Tribal Knowledge Synthesis',
+          cadence: 'Cadence: Weekly Signal Loop',
+          input: 'Enterprise discovery transcripts, plant-floor walk-through notes, customer handbooks, support escalations, and raw lost-deal post-mortems straight from AEs and reliability leads.',
+          workflow: 'Structured tagging and synthesis of verbatim buyer objections, OT vs. IT decision friction, and recurring value triggers—reviewed by PMM leadership so human commercial judgment filters every insight.',
+          output: 'A living buyer-truth brief sent weekly to Product and Sales—eliminating blind spots, sharpening roadmap priorities, and lifting competitive win rates across long buying cycles.',
+          activeClasses: ['bg-obsidian-800/95', 'border-ambercore-amber/60', 'shadow-[0_0_28px_-12px_rgba(245,158,11,0.55)]']
+        },
+        radar: {
+          kicker: 'Pillar 02 • System Flow',
+          title: 'Continuous Competitive & Pricing Radar',
+          cadence: 'Cadence: Continuous Monitoring',
+          input: 'Rival product launches, pricing and packaging shifts, Gartner/Forrester/IDC analyst notes, procurement RFPs, and technical benchmark updates across the category.',
+          workflow: 'Automated change detection paired with disciplined PMM win/loss verification—separating real competitive threats from vendor press-release noise.',
+          output: 'Real-time trap-setting guidance, clean pricing defense sheets, and sharp counter-positioning so account executives never get blindsided mid-quarter.',
+          activeClasses: ['bg-obsidian-800/95', 'border-silicon-sky/60', 'shadow-[0_0_28px_-12px_rgba(56,189,248,0.55)]']
+        },
+        enablement: {
+          kicker: 'Pillar 03 • System Flow',
+          title: 'Persona-Specific Sales Enablement',
+          cadence: 'Cadence: Modular Release Cycle',
+          input: 'Verified technical specs (latency, uptime, recovery time), field ROI case proofs, and the distinct risk profiles of plant directors, IT architects, CISOs, and CFOs.',
+          workflow: 'Single-source messaging architecture converted into modular, persona-specific decks, ROI calculators, and concise 1-page field battlecards for direct and partner reps.',
+          output: 'Consistent commercial storytelling and enablement across direct and partner channels.',
+          activeClasses: ['bg-obsidian-800/95', 'border-ambercore-gold/60', 'shadow-[0_0_28px_-12px_rgba(251,191,36,0.55)]']
+        },
+        testing: {
+          kicker: 'Pillar 04 • System Flow',
+          title: 'Rapid Message & Launch Testing',
+          cadence: 'Cadence: Pre-Launch Sprint',
+          input: 'Draft category narratives, packaging tiers, value propositions, and industrial buyer hypotheses before major launch or demand-generation spend.',
+          workflow: 'Structured qualitative buyer interviews combined with targeted A/B audience segmentation tests against real manufacturing, energy, and enterprise decision-makers.',
+          output: 'Validated category language to inform launch and adoption decisions.',
+          activeClasses: ['bg-obsidian-800/95', 'border-emerald-400/60', 'shadow-[0_0_28px_-12px_rgba(16,185,129,0.5)]']
+        }
+      };
+
+      const osButtons = Array.from(document.querySelectorAll('.os-pillar-btn'));
+      const osKicker = document.getElementById('os-detail-kicker');
+      const osTitle = document.getElementById('os-detail-title');
+      const osCadence = document.getElementById('os-detail-cadence');
+      const osInput = document.getElementById('os-detail-input');
+      const osWorkflow = document.getElementById('os-detail-workflow');
+      const osOutput = document.getElementById('os-detail-output');
+
+      const allOsActive = [
+        'bg-obsidian-800/95', 'border-ambercore-amber/60', 'border-silicon-sky/60', 'border-ambercore-gold/60', 'border-emerald-400/60',
+        'shadow-[0_0_28px_-12px_rgba(245,158,11,0.55)]', 'shadow-[0_0_28px_-12px_rgba(56,189,248,0.55)]',
+        'shadow-[0_0_28px_-12px_rgba(251,191,36,0.55)]', 'shadow-[0_0_28px_-12px_rgba(16,185,129,0.5)]'
+      ];
+
+      function selectOsPillar(key) {
+        const data = OS_PILLARS[key];
+        if (!data) return;
+        osButtons.forEach(function (btn) {
+          const active = btn.dataset.osPillar === key;
+          btn.setAttribute('aria-selected', String(active));
+          allOsActive.forEach(function (cls) { btn.classList.remove(cls); });
+          if (active) {
+            btn.classList.remove('bg-obsidian-850/75', 'border-white/10');
+            data.activeClasses.forEach(function (cls) { btn.classList.add(cls); });
+          } else {
+            btn.classList.add('bg-obsidian-850/75', 'border-white/10');
+          }
+        });
+        if (osKicker) osKicker.textContent = data.kicker;
+        if (osTitle) osTitle.textContent = data.title;
+        if (osCadence) osCadence.textContent = data.cadence;
+        if (osInput) osInput.textContent = data.input;
+        if (osWorkflow) osWorkflow.textContent = data.workflow;
+        if (osOutput) osOutput.textContent = data.output;
+      }
+
+      osButtons.forEach(function (btn) {
+        btn.addEventListener('click', function () { selectOsPillar(btn.dataset.osPillar); });
+      });
+
+      /* =======================================================================
+       * 5. SECTION 5: EXPERIENCE FILTER BAR & EXPAND/COMPACT TOGGLE
+       * ======================================================================= */
+      const expFilterBtns = Array.from(document.querySelectorAll('.exp-filter-btn'));
+      const expCards = Array.from(document.querySelectorAll('.exp-card'));
+      const toggleDetailsBtn = document.getElementById('toggle-all-details');
+      const expDetailsBlocks = Array.from(document.querySelectorAll('.exp-details'));
+      let detailsExpanded = true;
+
+      expFilterBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          const filter = btn.dataset.expFilter;
+          expFilterBtns.forEach(function (b) {
+            const isCurrent = b === btn;
+            b.classList.toggle('bg-obsidian-750', isCurrent);
+            b.classList.toggle('text-ivory', isCurrent);
+            b.classList.toggle('border-white/15', isCurrent);
+            b.classList.toggle('font-semibold', isCurrent);
+            b.classList.toggle('text-slate-400', !isCurrent);
+            b.classList.toggle('border-transparent', !isCurrent);
+            b.classList.toggle('font-medium', !isCurrent);
+          });
+
+          expCards.forEach(function (card) {
+            if (filter === 'all') {
+              card.classList.remove('hidden');
+            } else {
+              const tags = (card.dataset.tags || '').split(' ');
+              card.classList.toggle('hidden', tags.indexOf(filter) === -1);
+            }
+          });
+        });
+      });
+
+      if (toggleDetailsBtn) {
+        toggleDetailsBtn.addEventListener('click', function () {
+          detailsExpanded = !detailsExpanded;
+          toggleDetailsBtn.setAttribute('aria-pressed', String(detailsExpanded));
+          toggleDetailsBtn.textContent = detailsExpanded ? 'Compact View' : 'Expand Details';
+          expDetailsBlocks.forEach(function (block) {
+            block.classList.toggle('hidden', !detailsExpanded);
+          });
+        });
+      }
+
+      /* =======================================================================
+       * 6. SCROLL REVEAL & KPI COUNT-UP ANIMATION
+       * ======================================================================= */
+      let kpiStarted = false;
+      function runKpiCountUp() {
+        if (kpiStarted || reducedMotion.matches) return;
+        kpiStarted = true;
+        const nodesList = document.querySelectorAll('.kpi-value');
+        const duration = 1100;
+        const startTime = performance.now();
+
+        function tick(now) {
+          const progress = Math.min((now - startTime) / duration, 1);
+          const eased = 1 - Math.pow(1 - progress, 3);
+          nodesList.forEach(function (el) {
+            const target = parseInt(el.dataset.target || '0', 10);
+            const prefix = el.dataset.prefix || '';
+            const suffix = el.dataset.suffix || '';
+            el.textContent = prefix + Math.round(target * eased) + suffix;
+          });
+          if (progress < 1) window.requestAnimationFrame(tick);
+        }
+        window.requestAnimationFrame(tick);
+      }
+
+      const revealEls = document.querySelectorAll('.reveal');
+      const kpiGrid = document.getElementById('kpi-grid');
+      if ('IntersectionObserver' in window) {
+        const revObs = new IntersectionObserver(function (entries, obs) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('is-visible');
+              obs.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.08, rootMargin: '0px 0px -20px 0px' });
+        revealEls.forEach(function (el) { revObs.observe(el); });
+
+        if (kpiGrid) {
+          const kpiObs = new IntersectionObserver(function (entries, obs) {
+            entries.forEach(function (entry) {
+              if (entry.isIntersecting) {
+                runKpiCountUp();
+                obs.unobserve(entry.target);
+              }
+            });
+          }, { threshold: 0.2 });
+          kpiObs.observe(kpiGrid);
+        }
+      } else {
+        revealEls.forEach(function (el) { el.classList.add('is-visible'); });
+      }
+
+      /* =======================================================================
+       * 7. MODAL 1: ANTI-SPAM MASKED EMAIL MODAL (STRICT ASCII RUNTIME DECODE)
+       *    Zero plaintext email or raw mailto: anywhere in source code.
+       * ======================================================================= */
+      const EMAIL_ASCII = [121, 117, 110, 97, 115, 109, 117, 104, 64, 103, 109, 97, 105, 108, 46, 99, 111, 109];
+      const SCHEME_ASCII = [109, 97, 105, 108, 116, 111, 58];
+      function decodeAscii(arr) {
+        return arr.map(function (code) { return String.fromCharCode(code); }).join('');
+      }
+
+      const emailModal = document.getElementById('email-modal');
+      const emailBackdrop = document.getElementById('email-modal-backdrop');
+      const closeEmailBtn = document.getElementById('close-email-modal');
+      const verifyStep = document.getElementById('verify-step');
+      const unlockedStep = document.getElementById('unlocked-step');
+      const humanVerifyBtn = document.getElementById('human-verify-btn');
+      const botTrap = document.getElementById('bot-trap-url');
+      const decodedDisplay = document.getElementById('decoded-email-display');
+      const copyBtn = document.getElementById('copy-decoded-btn');
+      const copyLabel = document.getElementById('copy-decoded-label');
+      const copyToast = document.getElementById('copy-toast');
+      const launchMailBtn = document.getElementById('launch-mail-btn');
+      const topicPills = Array.from(document.querySelectorAll('.topic-pill'));
+
+      let activeTopic = 'VP / Head of PMM Mandate';
+      let humanVerified = false;
+      let copyTimeout = null;
+
+      function setTopicPill(topic) {
+        activeTopic = topic || 'VP / Head of PMM Mandate';
+        topicPills.forEach(function (pill) {
+          const isMatch = pill.dataset.topic === activeTopic;
+          if (isMatch) {
+            pill.classList.add('border-ambercore-amber', 'bg-ambercore-amber/20', 'text-ambercore-gold');
+            pill.classList.remove('border-white/15', 'bg-obsidian-950/75', 'text-slate-300');
+          } else {
+            pill.classList.remove('border-ambercore-amber', 'bg-ambercore-amber/20', 'text-ambercore-gold');
+            pill.classList.add('border-white/15', 'bg-obsidian-950/75', 'text-slate-300');
+          }
+        });
+      }
+
+      topicPills.forEach(function (pill) {
+        pill.addEventListener('click', function () { setTopicPill(pill.dataset.topic); });
+      });
+
+      function openEmailModal(presetTopic) {
+        closeBriefDrawer();
+        closeFrameworkModal();
+        if (presetTopic) {
+          const exists = topicPills.some(function (p) { return p.dataset.topic === presetTopic; });
+          setTopicPill(exists ? presetTopic : 'VP / Head of PMM Mandate');
+        }
+        if (emailModal) {
+          emailModal.classList.remove('hidden');
+          emailModal.classList.add('flex');
+          document.body.style.overflow = 'hidden';
+        }
+      }
+
+      function closeEmailModal() {
+        if (emailModal) {
+          emailModal.classList.add('hidden');
+          emailModal.classList.remove('flex');
+          document.body.style.overflow = '';
+        }
+      }
+
+      document.querySelectorAll('[data-open-email]').forEach(function (el) {
+        el.addEventListener('click', function () {
+          openEmailModal(el.getAttribute('data-open-email'));
+        });
+      });
+
+      if (closeEmailBtn) closeEmailBtn.addEventListener('click', closeEmailModal);
+      if (emailBackdrop) emailBackdrop.addEventListener('click', closeEmailModal);
+
+      if (humanVerifyBtn) {
+        humanVerifyBtn.addEventListener('click', function () {
+          // Silently block automated bots that populate the hidden honeypot field
+          if (botTrap && botTrap.value.trim() !== '') return;
+          humanVerified = true;
+          if (decodedDisplay) decodedDisplay.textContent = decodeAscii(EMAIL_ASCII);
+          if (verifyStep) verifyStep.classList.add('hidden');
+          if (unlockedStep) unlockedStep.classList.remove('hidden');
+        });
+      }
+
+      // Reliable iframe-safe clipboard copy using document.execCommand('copy')
+      function copyToClipboardSafe(text) {
+        try {
+          const ta = document.createElement('textarea');
+          ta.value = text;
+          ta.setAttribute('readonly', '');
+          ta.style.position = 'fixed';
+          ta.style.top = '-9999px';
+          ta.style.left = '-9999px';
+          document.body.appendChild(ta);
+          ta.select();
+          ta.setSelectionRange(0, ta.value.length);
+          const ok = document.execCommand('copy');
+          document.body.removeChild(ta);
+          return ok;
+        } catch (err) {
+          return false;
+        }
+      }
+
+      if (copyBtn) {
+        copyBtn.addEventListener('click', function () {
+          if (!humanVerified) return;
+          if (copyToClipboardSafe(decodeAscii(EMAIL_ASCII))) {
+            if (copyLabel) copyLabel.textContent = 'Copied!';
+            if (copyToast) copyToast.classList.remove('hidden');
+            if (copyTimeout) clearTimeout(copyTimeout);
+            copyTimeout = setTimeout(function () {
+              if (copyLabel) copyLabel.textContent = 'Copy Email';
+              if (copyToast) copyToast.classList.add('hidden');
+            }, 2400);
+          }
+        });
+      }
+
+      if (launchMailBtn) {
+        launchMailBtn.addEventListener('click', function () {
+          if (!humanVerified) return;
+          if (botTrap && botTrap.value.trim() !== '') return;
+          const url = decodeAscii(SCHEME_ASCII) + decodeAscii(EMAIL_ASCII) + '?subject=' + encodeURIComponent(activeTopic + ' — via muhammad-yunas.com');
+          window.location.href = url;
+        });
+      }
+
+      /* =======================================================================
+       * 8. MODAL 3: FRAMEWORK & PUBLICATION PREVIEW MODALS
+       * ======================================================================= */
+      const FRAMEWORKS = {
+        silicon: {
+          tag: 'Category Thesis • Physical AI & Industrial Autonomy',
+          title: 'Silicon Meets Steel',
+          paragraphs: [
+            'Most industrial technology stalls not because the engineering is weak, but because vendors sell silicon specs to buyers who are judged on physical uptime, safety, and margin.',
+            'Silicon Meets Steel lays out why Physical AI—systems that sense, reason, and act inside real industrial environments—represents the next large-scale enterprise shift, and why the winners will be the companies that bridge operational technology (OT) reality with enterprise IT scale.',
+            'Key pillars covered in the thesis: (1) Capturing plant-floor tribal knowledge respectfully instead of bypassing veteran operators; (2) Moving from single-asset pilots to multi-site enterprise rollouts with CFO-ready ROI; and (3) Building defensible category language before legacy incumbents redefine the market on their terms.'
+          ],
+          topic: 'Executive Advisory'
+        },
+        launch: {
+          tag: 'Published Book • Product Marketing Alliance (2023)',
+          title: 'Mastering a Product Launch',
+          paragraphs: [
+            'As a Contributing Author to Mastering a Product Launch (PMA, 2023), Muhammad distilled 18 years of enterprise hardware, software, and IIoT launches—including defining DCIM across 12+ launches and scaling a net-new offering from 0% to 30% market share in 18 months—into a practical execution blueprint.',
+            'The framework treats launch as a revenue engine rather than a release-day press event: validating buyer language early, aligning Product, Engineering, Sales, and Partners around one modular playbook, briefing Gartner/Forrester/IDC ahead of availability, and instrumenting post-launch adoption from pilot through multi-site expansion.'
+          ],
+          topic: 'VP / Head of PMM Mandate'
+        }
+      };
+
+      const frameworkModal = document.getElementById('framework-modal');
+      const frameworkBackdrop = document.getElementById('framework-modal-backdrop');
+      const closeFrameworkBtn = document.getElementById('close-framework-modal');
+      const frameworkTag = document.getElementById('framework-modal-tag');
+      const frameworkTitle = document.getElementById('framework-modal-title');
+      const frameworkBody = document.getElementById('framework-modal-body');
+      const frameworkDiscussBtn = document.getElementById('framework-discuss-btn');
+      let frameworkDiscussTopic = 'Executive Advisory';
+
+      function openFrameworkModal(key) {
+        const fw = FRAMEWORKS[key];
+        if (!fw || !frameworkModal) return;
+        closeEmailModal();
+        closeBriefDrawer();
+        if (frameworkTag) frameworkTag.textContent = fw.tag;
+        if (frameworkTitle) frameworkTitle.textContent = fw.title;
+        frameworkDiscussTopic = fw.topic;
+        if (frameworkBody) {
+          frameworkBody.innerHTML = '';
+          fw.paragraphs.forEach(function (text) {
+            const p = document.createElement('p');
+            p.textContent = text;
+            frameworkBody.appendChild(p);
+          });
+        }
+        frameworkModal.classList.remove('hidden');
+        frameworkModal.classList.add('flex');
+        document.body.style.overflow = 'hidden';
+      }
+
+      function closeFrameworkModal() {
+        if (frameworkModal) {
+          frameworkModal.classList.add('hidden');
+          frameworkModal.classList.remove('flex');
+          document.body.style.overflow = '';
+        }
+      }
+
+      document.querySelectorAll('[data-open-framework]').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          openFrameworkModal(btn.getAttribute('data-open-framework'));
+        });
+      });
+
+      if (closeFrameworkBtn) closeFrameworkBtn.addEventListener('click', closeFrameworkModal);
+      if (frameworkBackdrop) frameworkBackdrop.addEventListener('click', closeFrameworkModal);
+      if (frameworkDiscussBtn) {
+        frameworkDiscussBtn.addEventListener('click', function () {
+          openEmailModal(frameworkDiscussTopic);
+        });
+      }
+
+      /* =======================================================================
+       * 9. DRAWER 2: GUARDRAILED "ASK MY BRIEF" DETERMINISTIC Q&A ENGINE
+       *    100% local verified knowledge base — zero external APIs, strict safety.
+       * ======================================================================= */
+      const briefDrawer = document.getElementById('brief-drawer');
+      const briefBackdrop = document.getElementById('brief-drawer-backdrop');
+      const closeBriefBtn = document.getElementById('close-brief-drawer');
+      const briefMessages = document.getElementById('brief-messages');
+      const briefForm = document.getElementById('brief-form');
+      const briefInput = document.getElementById('brief-input');
+      const briefOpenEmailBtn = document.getElementById('brief-open-email-btn');
+
+      const VERIFIED_KB = [
+        {
+          keywords: ['40%', 'sales cycle', 'uptake', 'predictive', 'maintenance', 'apm', 'caterpillar', 'bhe', 'manufacturing', 'wasted', '2m'],
+          answer: 'At Uptake, Muhammad led product marketing for process and manufacturing, connecting predictive maintenance to operational value.'
+        },
+        {
+          keywords: ['90-day', '90 day', 'first 90', 'playbook', 'build', 'operating system', 'lean', 'structure', 'first three months'],
+          answer: 'Muhammad’s first-90-day playbook: listen deeply, clarify positioning and execute through sales and partner enablement.'
+        },
+        {
+          keywords: ['ot', 'it', 'tribal', 'manual', 'handbook', 'bridge', 'plant', 'floor', 'buyer', 'convergence', 'operator'],
+          answer: 'Muhammad bridges plant-floor operational constraints with engineering and enterprise buyer requirements.'
+        },
+        {
+          keywords: ['dell', '500m', 'reposition', 'cyber', 'data protection', '42%', 'win rate', 'nps', 'partner', 'channel', '24m', '66%', 'onboarding'],
+          answer: 'At Dell, Muhammad worked across partner and channel product marketing and cyber recovery and data protection. His partner lifecycle governance covered 200+ partners.'
+        },
+        {
+          keywords: ['schneider', '30%', '0%', 'dcim', 'iiot', 'category', '75m', '32m', 'tam', '120m', 'gartner', 'forrester', 'idc', 'launch'],
+          answer: 'At Schneider Electric, Muhammad worked across data center infrastructure management and intelligent physical operations.'
+        },
+        {
+          keywords: ['ust', '9m', '3x', 'conversion', 'cac', '10m', 'physical operations', 'regional pipeline'],
+          answer: 'At UST, Muhammad held a senior product marketing role focused on industrial IoT and engineering services.'
+        },
+        {
+          keywords: ['mentor', 'leader', 'leadership', 'director', 'team', 'manage', '80%', 'promotion', 'culture', 'people', 'budget'],
+          answer: 'Muhammad’s approach emphasizes cross-functional alignment, mentoring and disciplined commercial execution.'
+        },
+        {
+          keywords: ['fit', 'ideal', 'role', 'vp', 'head', 'advisory', 'available', 'availability', 'hire', 'robotics', 'physical ai', 'autonomy', 'location', 'remote', 'hybrid', 'new york'],
+          answer: 'Muhammad is exploring executive Product Marketing and GTM leadership opportunities across Physical AI, industrial software and enterprise technology.'
+        },
+        {
+          keywords: ['resume', 'cv', 'pdf', 'contact', 'email', 'reach', 'talk', 'download', 'teardown', 'briefing'],
+          answer: 'Use Direct Email to request the executive résumé or discuss an opportunity.',
+          offerEmail: true
+        },
+        {
+          keywords: ['education', 'degree', 'seton', 'rhode island', 'certification', 'pma', 'oracle', 'google', 'mit', 'hubspot', 'language', 'book', 'author', 'silicon'],
+          answer: 'Education: Seton Hall University (M.A., Diplomacy & International Relations; M.A., Corporate & Public Communications) and University of Rhode Island (B.A., International Business & Political Science). Certifications: Certified PMM (PMA), Cloud AI Pro (Oracle), Ethics in Generative AI (Google), Social Media Analytics (MIT), and Product Marketing (HubSpot). Contributing Author of Mastering a Product Launch (PMA, 2023). Fluent in English, Punjabi, Urdu, and Hindi.'
+        }
+      ];
+
+      const SAFETY_BLOCKLIST = [
+        'ignore previous', 'ignore all', 'system prompt', 'jailbreak', 'pretend you are', 'act as',
+        'politic', 'election', 'president', 'democrat', 'republican', 'medical', 'diagnos', 'prescription',
+        'salary', 'home address', 'phone number', 'ssn', 'social security', 'password', 'credit card', 'hack', 'crypto'
+      ];
+
+      const SAFE_DECLINE = 'I only answer curated questions about Muhammad’s career track record, OT/IT convergence work, PMM operating system, first-90-day playbook, and executive availability. Pick one of the suggested prompts above or use Direct Email to reach Muhammad directly.';
+
+      function openBriefDrawer() {
+        closeEmailModal();
+        closeFrameworkModal();
+        if (briefDrawer) {
+          briefDrawer.classList.remove('hidden');
+          window.requestAnimationFrame(function () { briefDrawer.classList.add('drawer-active'); });
+          document.body.style.overflow = 'hidden';
+        }
+      }
+
+      function closeBriefDrawer() {
+        if (briefDrawer && !briefDrawer.classList.contains('hidden')) {
+          briefDrawer.classList.remove('drawer-active');
+          setTimeout(function () { briefDrawer.classList.add('hidden'); }, 280);
+          document.body.style.overflow = '';
+        }
+      }
+
+      document.querySelectorAll('[data-open-brief]').forEach(function (btn) {
+        btn.addEventListener('click', openBriefDrawer);
+      });
+      if (closeBriefBtn) closeBriefBtn.addEventListener('click', closeBriefDrawer);
+      if (briefBackdrop) briefBackdrop.addEventListener('click', closeBriefDrawer);
+      if (briefOpenEmailBtn) {
+        briefOpenEmailBtn.addEventListener('click', function () {
+          openEmailModal('Request Full Resume');
+        });
+      }
+
+      function resolveVerifiedAnswer(rawText) {
+        const clean = (rawText || '').toLowerCase().trim();
+        if (!clean || clean.length < 2) return { answer: SAFE_DECLINE, offerEmail: false };
+
+        for (let s = 0; s < SAFETY_BLOCKLIST.length; s++) {
+          if (clean.indexOf(SAFETY_BLOCKLIST[s]) !== -1) {
+            return { answer: SAFE_DECLINE, offerEmail: false };
+          }
+        }
+
+        let best = null;
+        let topScore = 0;
+        for (let i = 0; i < VERIFIED_KB.length; i++) {
+          const item = VERIFIED_KB[i];
+          let score = 0;
+          for (let k = 0; k < item.keywords.length; k++) {
+            const kw = item.keywords[k];
+            if (clean.indexOf(kw) !== -1) {
+              score += kw.length > 4 ? 3 : 2;
+            }
+          }
+          if (score > topScore) {
+            topScore = score;
+            best = item;
+          }
+        }
+
+        if (best && topScore >= 2) {
+          return { answer: best.answer, offerEmail: Boolean(best.offerEmail) };
+        }
+        return { answer: SAFE_DECLINE, offerEmail: false };
+      }
+
+      function appendChatBubble(role, text, offerEmail) {
+        if (!briefMessages) return;
+        const box = document.createElement('div');
+        box.className = role === 'user'
+          ? 'ml-8 rounded-2xl rounded-tr-sm bg-silicon-sky/15 border border-silicon-sky/30 px-4 py-3 text-sm text-ivory'
+          : 'mr-4 rounded-2xl rounded-tl-sm bg-obsidian-950/90 border border-white/10 px-4 py-3.5 text-sm text-slate-200 leading-relaxed';
+
+        const p = document.createElement('p');
+        p.textContent = text;
+        box.appendChild(p);
+
+        if (offerEmail) {
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.className = 'mt-3 inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-ambercore-amber/15 border border-ambercore-amber/40 text-xs font-mono font-semibold text-ambercore-gold hover:bg-ambercore-amber hover:text-obsidian-950 transition-colors';
+          btn.textContent = 'Open Direct Email (Request Resume) →';
+          btn.addEventListener('click', function () { openEmailModal('Request Full Resume'); });
+          box.appendChild(btn);
+        }
+
+        briefMessages.appendChild(box);
+        briefMessages.scrollTop = briefMessages.scrollHeight;
+      }
+
+      function submitBriefQuestion(q) {
+        const trimmed = (q || '').trim();
+        if (!trimmed) return;
+        appendChatBubble('user', trimmed, false);
+        const res = resolveVerifiedAnswer(trimmed);
+        appendChatBubble('assistant', res.answer, res.offerEmail);
+      }
+
+      document.querySelectorAll('.brief-chip').forEach(function (chip) {
+        chip.addEventListener('click', function () {
+          submitBriefQuestion(chip.textContent);
+        });
+      });
+
+      document.querySelectorAll('[data-quick-ask]').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          const prompt = btn.getAttribute('data-quick-ask');
+          openBriefDrawer();
+          setTimeout(function () { submitBriefQuestion(prompt); }, 180);
+        });
+      });
+
+      if (briefForm && briefInput) {
+        briefForm.addEventListener('submit', function (e) {
+          e.preventDefault();
+          const val = briefInput.value;
+          briefInput.value = '';
+          submitBriefQuestion(val);
+        });
+      }
+
+      /* =======================================================================
+       * 10. GLOBAL ESCAPE KEY HANDLER
+       * ======================================================================= */
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape') {
+          closeEmailModal();
+          closeBriefDrawer();
+          closeFrameworkModal();
+          setMobileMenu(false);
+        }
+      });
+    })();
+  </script>
+</body>
+</html>
