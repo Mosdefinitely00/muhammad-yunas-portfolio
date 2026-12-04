@@ -216,6 +216,39 @@
     }
   html {scroll-padding-top: 84px;}
 @media (prefers-reduced-motion: reduce) { * {animation-duration: 0.01ms !important;} }
+
+/* V2.1.1 — header and executive brief alignment */
+#site-header nav { height:76px; gap:12px; }
+#site-header nav > a:first-child { min-width:0; flex-shrink:1; }
+#site-header nav > a:first-child > span:last-child { font-size:16px; letter-spacing:.12em; line-height:1.25; }
+#site-header nav > div:last-child { gap:12px; }
+#site-header nav > div:last-child > button, #site-header nav > div:last-child > a { width:44px; height:44px; flex-shrink:0; margin-left:0; }
+#site-header nav > div:last-child svg { width:21px; height:21px; }
+#site-header nav > div:nth-child(2) { gap:18px; }
+html {scroll-padding-top:92px;}
+#hero-brief-action { display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center; gap:8px; min-height:64px; }
+#hero-brief-action button { display:inline-flex; align-items:center; justify-content:center; min-height:44px; padding:10px 18px; }
+#contact button[data-open-brief] { display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center; }
+#contact button[data-open-brief] > div:first-child { width:100%; justify-content:center; gap:12px; flex-wrap:wrap; }
+#brief-drawer-title { text-align:center; }
+@media (min-width:1024px) and (max-width:1279px) {
+ #site-header nav > div:nth-child(2) { display:none; }
+ #mobile-menu-btn { display:inline-flex; }
+ #mobile-menu:not(.hidden) { display:block; }
+}
+@media (max-width:639px) {
+ #site-header nav { height:72px; padding-inline:12px; gap:8px; }
+ #site-header nav > a:first-child { gap:6px; }
+ #site-header nav > a:first-child > span:last-child { font-size:12px; letter-spacing:.08em; }
+ #site-header nav > div:last-child { gap:8px; }
+ #site-header nav > div:last-child > button, #site-header nav > div:last-child > a { width:40px; height:40px; }
+ #site-header nav > div:last-child svg { width:19px; height:19px; }
+}
+@media (max-width:359px) {
+ #site-header nav { padding-inline:8px; gap:6px; }
+ #site-header nav > div:last-child { gap:6px; }
+ #site-header nav > a:first-child > span:last-child { font-size:11px; letter-spacing:.04em; }
+}
 </style>
 </head>
 <body class="bg-obsidian-950 text-ivory selection:bg-ambercore-amber/30 selection:text-ivory">
@@ -256,7 +289,7 @@
 </svg>
 </a>
 <!-- 3. Ask My Brief Icon -->
-<button aria-label="Open Ask My Brief curated executive Q&amp;A" class="inline-flex items-center justify-center w-9 h-9 rounded-full border border-emerald-400/40 bg-obsidian-850/90 text-emerald-300 hover:bg-emerald-400 hover:text-obsidian-950 hover:border-emerald-400 transition-all duration-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-emerald-400" data-open-brief="" title="Ask My Brief — Verified Q&amp;A" type="button">
+<button aria-label="Open Ask My Brief curated executive Q&amp;A" class="inline-flex items-center justify-center w-9 h-9 rounded-full border border-emerald-400/40 bg-obsidian-850/90 text-emerald-300 hover:bg-emerald-400 hover:text-obsidian-950 hover:border-emerald-400 transition-all duration-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-emerald-400" data-open-brief="" title="Ask My Brief — Curated Q&amp;A" type="button">
 <svg aria-hidden="true" class="w-4 h-4" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9" viewbox="0 0 24 24">
 <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10"></path>
 <path d="m9 12 2 2 4-4"></path>
@@ -351,12 +384,7 @@
 <!-- 3 Quick Proof Tiles -->
 <div class="grid grid-cols-3 gap-2.5 mb-5"><div class="rounded-xl bg-obsidian-950/80 border border-white/10 p-3 text-center"><p class="font-mono text-base font-bold text-ivory">18+</p><p class="text-xs text-slate-400 mt-1">Years of experience</p></div><div class="rounded-xl bg-obsidian-950/80 border border-white/10 p-3 text-center"><p class="font-mono text-base font-bold text-ivory">200+</p><p class="text-xs text-slate-400 mt-1">Dell partner ecosystem</p></div><div class="rounded-xl bg-obsidian-950/80 border border-white/10 p-3 text-center"><p class="font-mono text-base font-bold text-ivory">OT / IT</p><p class="text-xs text-slate-400 mt-1">Commercial specialization</p></div></div>
 <!-- 3 One-Click Starter Prompt Chips -->
-<div>
-<p class="font-mono text-[10px] uppercase tracking-[0.16em] text-slate-400 mb-2">
-                  Instant Executive Screen • Ask My Brief
-                </p>
-
-</div>
+<div id="hero-brief-action"><p class="font-mono text-[10px] uppercase tracking-[0.16em] text-slate-400">Instant Executive Screen</p><button type="button" data-open-brief class="rounded-xl border border-emerald-400/40 bg-obsidian-950/85 text-emerald-300 font-semibold text-sm hover:border-emerald-300 focus-visible:ring-2 focus-visible:ring-emerald-400">Ask My Brief</button></div>
 </aside>
 </div>
 </div>
