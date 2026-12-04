@@ -255,6 +255,11 @@ html {scroll-padding-top:92px;}
 #header-brief-action svg {flex-shrink:0;}
 @media(max-width:767px){#site-header nav > div:last-child > #header-brief-action {padding-inline:6px; flex-direction:column; gap:1px; font-size:9px; line-height:1.1;} #header-brief-action svg {width:16px!important;height:16px!important;} #site-header nav > a:first-child > span:last-child {overflow-wrap:normal;} }
 @media(min-width:1280px) and (max-width:1439px){#site-header nav > div:nth-child(2){gap:12px;} #site-header nav {padding-inline:24px;} #site-header nav > div:nth-child(2) a{font-size:12px;}}
+
+/* V2.1.4 — gold navigation hover and keyboard focus */
+#site-header nav a[href^="#"]:not([href="#top"]), #mobile-menu a[href^="#"] { transition:color .18s ease, background-color .18s ease; }
+#site-header nav a[href^="#"]:not([href="#top"]):hover, #site-header nav a[href^="#"]:not([href="#top"]):focus-visible, #mobile-menu a[href^="#"]:hover, #mobile-menu a[href^="#"]:focus-visible { color:#FBBF24; }
+#site-header nav a[href^="#"]:not([href="#top"]):focus-visible, #mobile-menu a[href^="#"]:focus-visible { outline:2px solid #FBBF24; outline-offset:4px; border-radius:4px; }
 </style>
 </head>
 <body class="bg-obsidian-950 text-ivory selection:bg-ambercore-amber/30 selection:text-ivory">
