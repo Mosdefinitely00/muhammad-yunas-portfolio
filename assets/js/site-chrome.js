@@ -15,14 +15,14 @@
 /* Closing CTA banner before the global footer (shared include). */
 (function () {
   var BOOK = 'https://calendar.app.google/4GdxCHG3AC7RQ1rV7';
-  var RESUME = '/Muhammad_Yunas_Resume_Executive.pdf';
+  var RESUME = '/assets/Muhammad-Yunas-Resume.pdf';
   function add() {
     if (document.querySelector('.myc-cta') || document.body.hasAttribute('data-no-cta')) return;
     var sec = document.createElement('section');
     sec.className = 'myc-cta'; sec.setAttribute('aria-labelledby', 'mycCtaTitle');
     sec.innerHTML = '<div class="myc-cta-inner">' +
       '<h2 id="mycCtaTitle">Ready to Bridge Deep Tech to Enterprise Pipeline?</h2>' +
-      '<p>Available for executive advisory, Fractional CRO/GTM, and full-time leadership roles in Physical AI &amp; Industrial IoT.</p>' +
+      '<p>Available for VP / Head of Product Marketing roles and executive advisory in Physical AI &amp; Industrial Autonomy.</p>' +
       '<div class="myc-cta-actions">' +
       '<a class="myc-cta-btn myc-cta-primary" href="' + BOOK + '" target="_blank" rel="noopener">Book Executive Briefing &rarr;</a>' +
       '<a class="myc-cta-btn myc-cta-outline" href="' + RESUME + '" download>Download Executive Resume (PDF)</a>' +
