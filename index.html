@@ -358,6 +358,7 @@ html {scroll-padding-top:92px;}
 <p class="text-sm sm:text-base lg:text-lg leading-relaxed text-slate-300 max-w-xl font-light mb-8 sm:mb-9">18+ years bridging plant-floor complexity and enterprise scale to build differentiated markets, accelerate adoption and drive revenue growth.</p>
 <!-- Prominent 3-Icon Executive Action Dock -->
 <div class="grid grid-cols-1 sm:grid-cols-3 gap-3.5"><a class="rounded-xl bg-ambercore-gold text-obsidian-950 px-5 py-4 font-bold text-center focus-visible:ring-2" href="#results">View Track Record</a><a class="rounded-xl border border-white/30 bg-obsidian-850 px-5 py-4 font-semibold text-center" href="/assets/Muhammad-Yunas-Resume.pdf" download>Download Resume</a><button class="rounded-xl border border-white/20 bg-obsidian-850 px-5 py-4 font-semibold text-center" data-open-email="VP / Head of PMM Mandate" type="button">Contact</button></div>
+<a class="demo-jump" href="#commercial-demo">Try the interactive GTM demo</a>
 </div>
 <!-- RIGHT 5 COLUMNS: EXECUTIVE COMMAND CARD (ELIMINATES WIDESCREEN DEAD SPACE) -->
 <div class="lg:col-span-5">
@@ -418,6 +419,124 @@ html {scroll-padding-top:92px;}
 <div aria-hidden="true" class="horizon-seam absolute bottom-0 inset-x-0"></div>
 </section>
 <!-- ==================== 2. SECTION: THE BRIDGE (OT / IT / EXECUTIVE 3-LENS SWITCHER) ==================== -->
+<section id="commercial-demo" aria-labelledby="demo-title">
+  <div class="demo-wrap">
+    <header class="demo-intro">
+      <img src="/assets/headshot-480.jpg" alt="Muhammad A. Yunas" width="86" height="86" loading="lazy">
+      <div><p class="demo-kicker">Muhammad A. Yunas · Product Marketing &amp; GTM</p>
+      <h2 id="demo-title">From signal to decision.</h2>
+      <p>Pick a market. See how I turn a technical signal into a buyer decision.</p></div>
+    </header>
+    <div role="group" aria-label="Pick a market" class="demo-choices">
+      <button type="button" aria-pressed="true" data-market="industrial">Industrial AI</button>
+      <button type="button" aria-pressed="false" data-market="resilience">Cyber resilience</button>
+      <button type="button" aria-pressed="false" data-market="infrastructure">Data center infrastructure</button>
+    </div>
+    <div class="demo-workspace">
+      <div id="demo-story" aria-live="polite">
+        <div class="demo-flow">
+          <article><h3>Signal</h3><p id="demo-signal">Machine telemetry shows a shift in vibration.</p></article>
+          <article><h3>Buyer question</h3><p id="demo-question">Can my team plan a repair before production stops?</p></article>
+          <article><h3>Proof to show</h3><p id="demo-proof">Use a pilot to measure warning lead time, alert accuracy and avoidable downtime.</p></article>
+        </div>
+        <p id="demo-experience">Career example · Uptake — predictive maintenance positioning for industrial buyers.</p>
+      </div>
+      <aside class="demo-model" aria-labelledby="demo-model-title">
+        <p class="demo-kicker">Illustrative scenario</p>
+        <h3 id="demo-model-title">What is an hour worth?</h3>
+        <label for="demo-hours">Hours recovered per month <output id="demo-hours-value" for="demo-hours">4</output></label>
+        <input id="demo-hours" type="range" min="0" max="12" step="1" value="4" aria-describedby="demo-assumption">
+        <p id="demo-assumption">Assume $2,500 per hour. Estimate before costs.</p>
+        <output id="demo-value" for="demo-hours" aria-live="polite">$10,000</output>
+        <p>Estimated monthly value</p>
+      </aside>
+    </div>
+    <a class="demo-next" href="#results">Explore the track record</a>
+    <p class="demo-motto">Listen deeply. Clarify relentlessly. Execute decisively.</p>
+  </div>
+</section>
+<style>
+#commercial-demo{scroll-margin-top:5rem;background:radial-gradient(ellipse at 8% 0%,#36291e 0%,transparent 54%),radial-gradient(ellipse at 90% 50%,#113539 0%,transparent 57%),#111620;color:#f6f3ed;padding:clamp(3rem,7vw,7rem) clamp(1.2rem,5vw,4rem);border-block:1px solid #38454f}
+#commercial-demo .demo-wrap{max-width:1200px;margin:auto}
+.demo-intro{display:flex;align-items:center;gap:1.35rem;margin-bottom:2rem}
+.demo-intro img{width:86px;height:86px;object-fit:cover;object-position:center 32%;border-radius:22px;border:1px solid #d6ab71;flex:none}
+#commercial-demo .demo-kicker{color:#ffd396;font:600 .85rem/1.5 ui-monospace,monospace}
+#demo-title{font:700 clamp(2.2rem,6vw,4.8rem)/1.03 Georgia,serif;letter-spacing:-.045em;margin:.25em 0}
+#commercial-demo p{line-height:1.55;color:#ccd7df}
+.demo-choices{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.2rem}
+.demo-choices button,.demo-next{display:inline-block;padding:.7rem 1rem;border:1px solid #697682;border-radius:.7rem;font-weight:700;background:#19232d;color:#f6f3ed}
+.demo-choices button[aria-pressed=true]{background:#a0f0d7;color:#102220;border-color:#a0f0d7}
+#commercial-demo :focus-visible,.demo-jump:focus-visible{outline:3px solid #ffd396;outline-offset:4px}
+.demo-workspace{display:grid;grid-template-columns:minmax(0,1.9fr) minmax(16rem,1fr);gap:1rem}
+.demo-flow{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.7rem}
+.demo-flow article,.demo-model{border:1px solid #55626d;background:#18212b;border-radius:1rem;padding:1.05rem}
+.demo-flow article{border-top:3px solid #ffc888}
+.demo-flow article:nth-child(2){border-top-color:#a4caef}
+.demo-flow article:nth-child(3){border-top-color:#a0f0d7}
+.demo-flow h3,.demo-model h3{font-size:1.15rem;font-weight:750;margin-bottom:.55rem}
+#demo-experience{margin:1rem .15rem}
+.demo-model label{display:flex;justify-content:space-between;gap:1rem}
+#demo-hours{width:100%;margin:.7rem 0;accent-color:#a0f0d7;cursor:pointer}
+#demo-value{display:block;font-size:clamp(2rem,4vw,3rem);font-weight:750;color:#a0f0d7;font-variant-numeric:tabular-nums}
+.demo-next{margin-top:1rem}
+.demo-motto{margin-top:1.4rem;font-style:italic}
+.demo-jump{display:inline-block;margin-top:1rem;color:#a0f0d7;text-decoration:underline;text-underline-offset:.3em;font-weight:700}
+@media(max-width:850px){.demo-workspace{grid-template-columns:1fr}}
+@media(max-width:550px){.demo-flow{grid-template-columns:1fr}.demo-intro{align-items:flex-start}.demo-intro img{width:54px;height:54px;border-radius:.8rem}}
+@media(prefers-reduced-motion:no-preference){.demo-choices button,.demo-next{transition:background .22s,color .22s,transform .22s}.demo-choices button:hover,.demo-next:hover{transform:translateY(-2px)}}
+</style>
+<script>
+(() => {
+  const stories = {
+    industrial: [
+      'Machine telemetry shows a shift in vibration.',
+      'Can my team plan a repair before production stops?',
+      'Use a pilot to measure warning lead time, alert accuracy and avoidable downtime.',
+      'Career example · Uptake — predictive maintenance positioning for industrial buyers.'
+    ],
+    resilience: [
+      'A recovery drill shows that critical applications take longer to restore than planned.',
+      'How quickly can we get essential services back online?',
+      'Time a realistic recovery drill and validate that restored applications work.',
+      'Career example · Dell Technologies — Data Protection and Cyber Resilience portfolio work and lifecycle governance across 200+ partners.'
+    ],
+    infrastructure: [
+      'Rack-level readings show a recurring temperature spike.',
+      'Can we identify the hotspot before it disrupts service or limits capacity?',
+      'Map rack temperatures during peak load and compare readings before and after remediation.',
+      'Career example · Schneider Electric — commercialization of data center infrastructure management.'
+    ]
+  };
+  const demo = document.querySelector('#commercial-demo');
+  const choices = [...demo.querySelectorAll('[data-market]')];
+  const fields = ['signal', 'question', 'proof', 'experience'].map(key => demo.querySelector('#demo-' + key));
+  const story = demo.querySelector('#demo-story');
+  const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
+  let transition;
+  for (const choice of choices) {
+    choice.addEventListener('click', () => {
+      if (choice.getAttribute('aria-pressed') === 'true') return;
+      choices.forEach(button => button.setAttribute('aria-pressed', String(button === choice)));
+      stories[choice.dataset.market].forEach((text, index) => { fields[index].textContent = text; });
+      transition?.cancel();
+      if (!reducedMotion.matches && story.animate) {
+        transition = story.animate([{opacity: .55, transform: 'translateY(5px)'}, {opacity: 1, transform: 'translateY(0)'}], {duration: 230, easing: 'ease-out'});
+      }
+    });
+  }
+  const hours = demo.querySelector('#demo-hours');
+  const label = demo.querySelector('#demo-hours-value');
+  const value = demo.querySelector('#demo-value');
+  const dollars = new Intl.NumberFormat('en-US', {style: 'currency', currency: 'USD', maximumFractionDigits: 0});
+  const update = () => {
+    label.value = hours.value;
+    value.value = dollars.format(hours.valueAsNumber * 2500);
+  };
+  hours.addEventListener('input', update);
+  update();
+})();
+</script>
+
 <section class="relative py-20 sm:py-28 bg-obsidian-850/45 section-glow" id="results">
 <div class="max-w-[1360px] mx-auto px-5 sm:px-8 lg:px-12">
 <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-12 reveal">
