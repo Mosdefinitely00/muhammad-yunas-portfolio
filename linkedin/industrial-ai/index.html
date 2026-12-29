@@ -42,4 +42,52 @@
  for(const id of ['speed','gate'])el(id).addEventListener('input',update);
  update();
 })();
-</script></main><footer><a href="/?utm_source=linkedin&utm_medium=social&utm_campaign=physical_ai&utm_content=featured_experience#experience">Explore my experience</a><a href="/assets/Muhammad-Yunas-Resume.pdf">View résumé (PDF)</a></footer></body></html>
+</script></main><footer><a href="/?utm_source=linkedin&utm_medium=social&utm_campaign=physical_ai&utm_content=featured_experience#experience">Explore my experience</a><a href="/assets/Muhammad-Yunas-Resume.pdf">View résumé (PDF)</a></footer><script>
+(()=>{
+const id='G-NG2H7GWNJN',key='portfolio-analytics-v1',landing=location.pathname.startsWith('/linkedin/industrial-ai/');
+let choice='',active=false;
+try{choice=localStorage.getItem(key)||''}catch{}
+const box=document.createElement('aside');
+box.setAttribute('aria-label','Analytics preferences');
+box.style.cssText='position:fixed;bottom:12px;left:12px;max-width:min(360px,calc(100vw - 24px));z-index:99999;background:#111b24;color:#eef3f2;border:1px solid #45555d;border-radius:12px;font:14px/1.45 system-ui;padding:12px;box-shadow:0 4px 20px #0003';
+box.innerHTML='<div>Allow Google Analytics cookies to measure visits, referral sources and interactions on this portfolio? Optional. You can change this below at any time. <a style="color:#9cded9;text-decoration:underline" href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">How Google uses data</a></div><div style="display:flex;gap:10px;margin-top:10px"><button type="button">Allow analytics</button><button type="button">Decline</button></div>';
+const settings=document.createElement('button');
+settings.type='button';settings.textContent='Analytics preferences';
+settings.style.cssText='display:block;margin:1rem auto;padding:10px;color:#c8d7df;background:#111b24;border-radius:8px;font:13px system-ui';
+document.body.append(settings,box);
+settings.onclick=()=>{box.hidden=false;box.querySelector('button').focus()};
+box.hidden=!!choice;
+function start(){
+ if(active)return;
+ active=true;
+ window.dataLayer=window.dataLayer||[];
+ function tag(){window.dataLayer.push(arguments)}
+ tag('js',new Date());
+ const config={allow_google_signals:false,allow_ad_personalization_signals:false};
+ if(landing)Object.assign(config,{campaign_source:'linkedin',campaign_medium:'social',campaign_name:'physical_ai',campaign_content:'profile_featured'});
+ tag('config',id,config);
+ const s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id='+id;document.head.append(s);
+ const send=(name,detail)=>{if(active)tag('event',name,{send_to:id,portfolio_section:detail,transport_type:'beacon'})};
+ document.addEventListener('toggle',e=>{if(e.target.open&&e.target.closest('#field-notes'))send('guide_open',e.target.closest('article').id)},true);
+ document.querySelector('#field-notes')?.addEventListener('change',e=>{if(e.target.matches('input[type=range]'))send('calculator_use',e.target.id)});
+ document.addEventListener('click',e=>{
+ const a=e.target.closest('a');if(!a)return;
+ if(/resume.*pdf$/i.test(a.pathname))send('resume_click','pdf');
+ else if(a.protocol==='mailto:')send('contact_click','email');
+ else if(landing&&a.origin===location.origin)send('portfolio_click',a.hash?'experience':'home');
+ },true);
+}
+box.querySelectorAll('button').forEach((button,i)=>{
+ button.style.cssText='flex:1;padding:9px 5px;background:#21343e;color:#fff;border:1px solid #9cded9;border-radius:7px;cursor:pointer';
+ button.onclick=()=>{
+ choice=i?'no':'yes';try{localStorage.setItem(key,choice)}catch{}
+ box.hidden=true;
+ if(!i){window['ga-disable-'+id]=false;start();return}
+ window['ga-disable-'+id]=true;
+ for(const name of ['_ga','_ga_NG2H7GWNJN'])for(const domain of ['','; Domain=muhammad-yunas.com'])document.cookie=name+'=; Max-Age=0; Path=/'+domain;
+ if(active)location.reload();
+ };
+});
+if(choice==='yes')start();
+})();
+</script></body></html>
