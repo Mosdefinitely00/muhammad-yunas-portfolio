@@ -42,7 +42,7 @@
  for(const id of ['speed','gate'])el(id).addEventListener('input',update);
  update();
 })();
-</script></main><footer><a href="/#experience">Explore my experience</a><a href="/assets/Muhammad-Yunas-Resume.pdf">View résumé (PDF)</a></footer><script>
+</script><section aria-labelledby="company-stage-title" style="margin:0 0 3rem"><h2 id="company-stage-title">Explore GTM priorities by company stage</h2><div class="fn-grid"><article><h3>Semiconductor &amp; AI platforms</h3><p>Turn platform capabilities into buyer decisions, design wins and ecosystem adoption.</p><a href="/#segment-ai-platforms" data-audience="ai-platforms">Explore relevant experience</a></article><article><h3>Established industrial enterprises</h3><p>Make industrial AI and connected infrastructure relevant to operators, engineering leaders and enterprise buyers.</p><a href="/#segment-industrial-enterprises" data-audience="industrial-enterprises">Explore relevant experience</a></article><article><h3>Mid-market &amp; growth companies</h3><p>Clarify differentiation, sharpen market entry and build repeatable enablement as the business scales.</p><a href="/#segment-growth-companies" data-audience="growth-companies">Explore relevant experience</a></article><article><h3>Emerging AI &amp; robotics companies</h3><p>Define the category, validate a buyer problem and translate technical evidence into a repeatable GTM motion.</p><a href="/#segment-emerging-ai" data-audience="emerging-ai">Explore relevant experience</a></article></div></section></main><footer><a href="/#experience">Explore my experience</a><a href="/assets/Muhammad-Yunas-Resume.pdf">View résumé (PDF)</a></footer><script>
 (()=>{
 const id='G-NG2H7GWNJN',key='portfolio-analytics-v1',landing=location.pathname.startsWith('/linkedin/industrial-ai/');
 let choice='',active=false;
@@ -71,6 +71,7 @@ function start(){
  document.querySelector('#field-notes')?.addEventListener('change',e=>{if(e.target.matches('input[type=range]'))send('calculator_use',e.target.id)});
  document.addEventListener('click',e=>{
  const a=e.target.closest('a');if(!a)return;
+ if(a.dataset.audience)send('segment_select',a.dataset.audience);
  if(/resume.*pdf$/i.test(a.pathname))send('resume_click','pdf');
  else if(a.protocol==='mailto:')send('contact_click','email');
  else if(landing&&a.origin===location.origin)send('portfolio_click',a.hash?'experience':'home');
