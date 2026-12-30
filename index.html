@@ -11,13 +11,13 @@
 <meta content="website" property="og:type"/>
 <meta content="https://muhammad-yunas.com/" property="og:url"/>
 <meta content="Muhammad A. Yunas" property="og:site_name"/>
-<meta content="Muhammad A. Yunas — Translating Silicon into Steel." property="og:title"/>
+<meta content="Muhammad A. Yunas — Building the Commercial Layer of Physical AI" property="og:title"/>
 <meta content="Eighteen years turning complex industrial and enterprise technology into clear buyer value, shorter sales cycles, and durable revenue—long before Physical AI had a name." property="og:description"/>
 <meta content="https://muhammad-yunas.com/assets/og-preview.jpg" property="og:image"/>
 <!-- Twitter Card Metadata -->
 <meta content="summary_large_image" name="twitter:card"/>
 <meta content="https://muhammad-yunas.com/" name="twitter:url"/>
-<meta content="Muhammad A. Yunas — Translating Silicon into Steel." name="twitter:title"/>
+<meta content="Muhammad A. Yunas — Building the Commercial Layer of Physical AI" name="twitter:title"/>
 <meta content="VP Product Marketing &amp; GTM Executive | 18+ Years Bridging Plant-Floor OT Reality &amp; Enterprise IT Scale." name="twitter:description"/>
 <meta content="https://muhammad-yunas.com/assets/og-preview.jpg" name="twitter:image"/>
 
@@ -341,7 +341,7 @@ html {scroll-padding-top:92px;}
 </div>
 <!-- Commanding Headline -->
 <p class="text-sm font-semibold uppercase tracking-widest text-ambercore-gold mb-3">Executive GTM &amp; Product Marketing Leader</p><h1 class="font-display text-4xl sm:text-5xl xl:text-[4.35rem] font-extrabold leading-[1.05] tracking-[-0.03em] text-ivory mb-5 sm:mb-6">
-              Translating Silicon into <span class="steel-gradient">Steel.</span>
+              Building the Commercial Layer of <span class="steel-gradient">Physical AI</span>
 </h1>
 <!-- Authentic Subheadline -->
 <p class="text-base sm:text-xl leading-relaxed text-slate-100 max-w-2xl font-normal mb-4">Commercializing Physical AI, industrial autonomy and complex B2B technology.</p>
@@ -1141,7 +1141,7 @@ html {scroll-padding-top:92px;}
 </style>
 <section id="field-notes" aria-labelledby="field-title">
 <small>EXECUTIVE INSIGHTS &nbsp; / &nbsp; INDUSTRIAL AI</small>
-<h2 id="field-title">Building the Commercial Layer of Physical AI</h2>
+<h2 id="field-title">Industrial AI Decision Guides</h2>
 <div class="fn-grid">
 <article id="edge-timing"><small>01 &nbsp; INDUSTRIAL EDGE</small><h3>Can the gate move in time?</h3>
 <p>A camera sees a defective seal one meter before the reject gate. How much time does the vision system have to decide?</p>
@@ -2531,13 +2531,13 @@ function start(){
  function tag(){window.dataLayer.push(arguments)}
  tag('js',new Date());
  const config={allow_google_signals:false,allow_ad_personalization_signals:false};
- if(landing)Object.assign(config,{campaign_source:'linkedin',campaign_medium:'social',campaign_name:'physical_ai',campaign_content:'profile_featured'});
  tag('config',id,config);
  const s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id='+id;document.head.append(s);
  const send=(name,detail)=>{if(active)tag('event',name,{send_to:id,portfolio_section:detail,transport_type:'beacon'})};
  document.addEventListener('toggle',e=>{if(e.target.open&&e.target.closest('#field-notes'))send('guide_open',e.target.closest('article').id)},true);
  document.querySelector('#field-notes')?.addEventListener('change',e=>{if(e.target.matches('input[type=range]'))send('calculator_use',e.target.id)});
  document.addEventListener('click',e=>{
+ const action=e.target.closest('[data-open-email]');if(action){send('contact_click','email');return;}
  const a=e.target.closest('a');if(!a)return;
  if(/resume.*pdf$/i.test(a.pathname))send('resume_click','pdf');
  else if(a.protocol==='mailto:')send('contact_click','email');
