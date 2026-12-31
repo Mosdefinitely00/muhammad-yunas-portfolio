@@ -33,21 +33,21 @@
         extend: {
           colors: {
             obsidian: {
-              950: '#060B14',
-              900: '#070C15',
-              850: '#0C1322',
-              800: '#111B2E',
-              750: '#17243D',
+              950: '#0B1B33',
+              900: '#0B1B33',
+              850: '#142848',
+              800: '#1C345D',
+              750: '#24416A',
             },
             ambercore: {
-              copper: '#EA580C',
-              amber: '#F59E0B',
-              gold: '#FBBF24',
-              rose: '#FDA4AF',
+              copper: '#86AFE0',
+              amber: '#A6C5EA',
+              gold: '#E8EDF4',
+              rose: '#BFD2E8',
             },
             silicon: {
-              cyan: '#06B6D4',
-              sky: '#38BDF8',
+              cyan: '#86AFE0',
+              sky: '#A6C5EA',
             },
             ivory: '#F8FAFC',
           },
@@ -66,7 +66,7 @@
      * GLOBAL THEME, GLASS SURFACES, EDGE HIGHLIGHTS & MOTION GUARDRAILS
      * ========================================================================= */
     html, body {
-      background-color: #060B14;
+      background-color: #0B1B33;
       color: #F8FAFC;
       font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
       -webkit-font-smoothing: antialiased;
@@ -77,7 +77,7 @@
 
     /* Glassmorphic executive card surfaces */
     .exec-card {
-      background: linear-gradient(155deg, rgba(17, 27, 46, 0.82) 0%, rgba(12, 19, 34, 0.94) 100%);
+      background: linear-gradient(155deg, rgba(28, 52, 93, 0.82) 0%, rgba(20, 40, 72, 0.94) 100%);
       backdrop-filter: blur(18px);
       -webkit-backdrop-filter: blur(18px);
       border: 1px solid rgba(148, 163, 184, 0.14);
@@ -102,30 +102,30 @@
       content: '';
       position: absolute;
       top: 0; left: 0; right: 0; height: 2px;
-      background: linear-gradient(90deg, rgba(234, 88, 12, 0.12) 0%, #F59E0B 50%, rgba(251, 191, 36, 0.12) 100%);
+      background: linear-gradient(90deg, rgba(31, 95, 168, 0.12) 0%, #A6C5EA 50%, rgba(166, 197, 234, 0.12) 100%);
     }
     .edge-cyan::before {
       content: '';
       position: absolute;
       top: 0; left: 0; right: 0; height: 2px;
-      background: linear-gradient(90deg, rgba(6, 182, 212, 0.12) 0%, #38BDF8 50%, rgba(56, 189, 248, 0.12) 100%);
+      background: linear-gradient(90deg, rgba(31, 95, 168, 0.12) 0%, #A6C5EA 50%, rgba(166, 197, 234, 0.12) 100%);
     }
     .edge-gold::before {
       content: '';
       position: absolute;
       top: 0; left: 0; right: 0; height: 2px;
-      background: linear-gradient(90deg, rgba(245, 158, 11, 0.15) 0%, #FDE68A 50%, rgba(245, 158, 11, 0.15) 100%);
+      background: linear-gradient(90deg, rgba(31, 95, 168, 0.15) 0%, #D7E5F5 50%, rgba(31, 95, 168, 0.15) 100%);
     }
     .edge-bridge::before {
       content: '';
       position: absolute;
       top: 0; left: 0; right: 0; height: 2px;
-      background: linear-gradient(90deg, #EA580C 0%, #FBBF24 50%, #38BDF8 100%);
+      background: linear-gradient(90deg, #86AFE0 0%, #E8EDF4 50%, #A6C5EA 100%);
     }
 
     /* Warm amber-to-gold gradient for "Steel." */
     .steel-gradient {
-      background: linear-gradient(105deg, #F59E0B 0%, #FBBF24 52%, #FEF08A 100%);
+      background: linear-gradient(105deg, #A6C5EA 0%, #E8EDF4 52%, #FFFFFF 100%);
       -webkit-background-clip: text;
       background-clip: text;
       color: transparent;
@@ -134,26 +134,26 @@
     /* Hero contrast veil preserving edge-to-edge horizon brilliance */
     .hero-veil {
       background:
-        radial-gradient(ellipse 72% 72% at 24% 46%, rgba(6, 11, 20, 0.68) 0%, rgba(6, 11, 20, 0.25) 68%, rgba(6, 11, 20, 0.42) 100%),
-        linear-gradient(180deg, rgba(6, 11, 20, 0.56) 0%, rgba(6, 11, 20, 0.06) 44%, rgba(6, 11, 20, 0.84) 93%, #060B14 100%);
+        radial-gradient(ellipse 72% 72% at 24% 46%, rgba(11, 27, 51, 0.68) 0%, rgba(11, 27, 51, 0.25) 68%, rgba(11, 27, 51, 0.42) 100%),
+        linear-gradient(180deg, rgba(11, 27, 51, 0.56) 0%, rgba(11, 27, 51, 0.06) 44%, rgba(11, 27, 51, 0.84) 93%, #0B1B33 100%);
     }
 
     /* Subtle widescreen atmospheric depth on lower sections */
     .section-glow {
       background-image:
-        radial-gradient(circle at 6% 16%, rgba(56, 189, 248, 0.065) 0%, transparent 38%),
-        radial-gradient(circle at 94% 82%, rgba(245, 158, 11, 0.075) 0%, transparent 40%);
+        radial-gradient(circle at 6% 16%, rgba(166, 197, 234, 0.065) 0%, transparent 38%),
+        radial-gradient(circle at 94% 82%, rgba(31, 95, 168, 0.075) 0%, transparent 40%);
     }
 
     /* Hairline horizon divider */
     .horizon-seam {
       height: 1px;
-      background: linear-gradient(90deg, rgba(234, 88, 12, 0) 0%, rgba(245, 158, 11, 0.4) 30%, rgba(251, 191, 36, 0.65) 50%, rgba(56, 189, 248, 0.4) 70%, rgba(56, 189, 248, 0) 100%);
+      background: linear-gradient(90deg, rgba(31, 95, 168, 0) 0%, rgba(31, 95, 168, 0.4) 30%, rgba(166, 197, 234, 0.65) 50%, rgba(166, 197, 234, 0.4) 70%, rgba(166, 197, 234, 0) 100%);
     }
 
     /* Vertical gradient spine for Experience Timeline */
     .timeline-line {
-      background: linear-gradient(180deg, #FBBF24 0%, #38BDF8 52%, #EA580C 100%);
+      background: linear-gradient(180deg, #E8EDF4 0%, #A6C5EA 52%, #86AFE0 100%);
     }
 
     /* Scroll reveal animations */
@@ -197,7 +197,7 @@
 
     /* Subtle dark scrollbar for drawer */
     .custom-scroll::-webkit-scrollbar { width: 6px; }
-    .custom-scroll::-webkit-scrollbar-track { background: rgba(6, 11, 20, 0.5); }
+    .custom-scroll::-webkit-scrollbar-track { background: rgba(11, 27, 51, 0.5); }
     .custom-scroll::-webkit-scrollbar-thumb { background: rgba(148, 163, 184, 0.28); border-radius: 999px; }
 
     @media (prefers-reduced-motion: reduce) {
@@ -249,8 +249,8 @@ html {scroll-padding-top:92px;}
 
 /* V2.1.4 — gold navigation hover and keyboard focus */
 #site-header nav a[href^="#"]:not([href="#top"]), #mobile-menu a[href^="#"] { transition:color .18s ease, background-color .18s ease; }
-#site-header nav a[href^="#"]:not([href="#top"]):hover, #site-header nav a[href^="#"]:not([href="#top"]):focus-visible, #mobile-menu a[href^="#"]:hover, #mobile-menu a[href^="#"]:focus-visible { color:#FBBF24; }
-#site-header nav a[href^="#"]:not([href="#top"]):focus-visible, #mobile-menu a[href^="#"]:focus-visible { outline:2px solid #FBBF24; outline-offset:4px; border-radius:4px; }
+#site-header nav a[href^="#"]:not([href="#top"]):hover, #site-header nav a[href^="#"]:not([href="#top"]):focus-visible, #mobile-menu a[href^="#"]:hover, #mobile-menu a[href^="#"]:focus-visible { color:#E8EDF4; }
+#site-header nav a[href^="#"]:not([href="#top"]):focus-visible, #mobile-menu a[href^="#"]:focus-visible { outline:2px solid #E8EDF4; outline-offset:4px; border-radius:4px; }
 </style>
 </head>
 <body class="bg-obsidian-950 text-ivory selection:bg-ambercore-amber/30 selection:text-ivory">
@@ -335,7 +335,7 @@ html {scroll-padding-top:92px;}
 <div class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-obsidian-850/85 backdrop-blur-md border border-ambercore-amber/35 shadow-[0_0_30px_-8px_rgba(245,158,11,0.45)] mb-6 sm:mb-7">
 <span aria-hidden="true" class="w-1.5 h-1.5 rounded-full bg-ambercore-amber"></span>
 <span class="font-mono text-[11px] sm:text-xs font-medium tracking-[0.16em] uppercase text-slate-200">
-                18+ Years  •  OT / IT Convergence  •  Long Island, New York
+                18+ Years  •  OT / IT Convergence  •  New York, New York
               </span>
 <span aria-hidden="true" class="w-1.5 h-1.5 rounded-full bg-silicon-sky"></span>
 </div>
@@ -874,7 +874,7 @@ html {scroll-padding-top:92px;}
 <div class="flex flex-col md:flex-row md:items-baseline justify-between gap-2">
 <div>
 <h3 class="font-display text-lg sm:text-xl font-bold text-ivory">Executive Advisory, Product Marketing &amp; GTM Strategy</h3>
-<p class="text-sm sm:text-base text-ambercore-gold font-medium mt-0.5">Independent Consultant  •  Long Island, New York</p>
+<p class="text-sm sm:text-base text-ambercore-gold font-medium mt-0.5">Independent Consultant  •  New York, New York</p>
 </div>
 <div class="md:text-right shrink-0">
 <p class="font-mono text-xs font-semibold text-ivory">Jul 2023 – Present</p>
@@ -1346,7 +1346,7 @@ html {scroll-padding-top:92px;}
         “Listen deeply. Clarify relentlessly. Execute decisively.”
       </p>
 <p class="font-mono text-xs text-slate-400">
-        © 2026 Muhammad A. Yunas  •  Long Island, New York
+        © 2026 Muhammad A. Yunas  •  New York, New York
       </p>
 </div>
 </footer>
@@ -1622,12 +1622,12 @@ html {scroll-padding-top:92px;}
 
         // A. Deep Midnight Slate Sky -> Burnt Copper -> Golden Amber -> Warm Rose-Gold Horizon
         const skyGrad = ctx.createLinearGradient(0, 0, 0, horizonY);
-        skyGrad.addColorStop(0.0, '#060B14');
+        skyGrad.addColorStop(0.0, '#0B1B33');
         skyGrad.addColorStop(0.4, '#0B1629');
         skyGrad.addColorStop(0.68, '#1B2841');
         skyGrad.addColorStop(0.84, '#5A2B26');
         skyGrad.addColorStop(0.94, '#B45309');
-        skyGrad.addColorStop(1.0, '#F59E0B');
+        skyGrad.addColorStop(1.0, '#A6C5EA');
         ctx.fillStyle = skyGrad;
         ctx.fillRect(0, 0, width, horizonY + 2);
 
@@ -1636,7 +1636,7 @@ html {scroll-padding-top:92px;}
         hazeGrad.addColorStop(0.0, 'rgba(253, 164, 175, 0)');
         hazeGrad.addColorStop(0.55, 'rgba(251, 146, 60, 0.14)');
         hazeGrad.addColorStop(0.82, 'rgba(253, 164, 175, 0.2)');
-        hazeGrad.addColorStop(1.0, 'rgba(251, 191, 36, 0.34)');
+        hazeGrad.addColorStop(1.0, 'rgba(166, 197, 234, 0.34)');
         ctx.fillStyle = hazeGrad;
         ctx.fillRect(0, horizonY - height * 0.26, width, height * 0.26);
 
@@ -1649,9 +1649,9 @@ html {scroll-padding-top:92px;}
           height * 0.2,
           Math.max(width, height) * 0.48
         );
-        leftCyan.addColorStop(0, 'rgba(56, 189, 248, 0.16)');
-        leftCyan.addColorStop(0.5, 'rgba(6, 182, 212, 0.05)');
-        leftCyan.addColorStop(1, 'rgba(6, 11, 20, 0)');
+        leftCyan.addColorStop(0, 'rgba(166, 197, 234, 0.16)');
+        leftCyan.addColorStop(0.5, 'rgba(31, 95, 168, 0.05)');
+        leftCyan.addColorStop(1, 'rgba(11, 27, 51, 0)');
         ctx.fillStyle = leftCyan;
         ctx.fillRect(0, 0, width, horizonY);
 
@@ -1661,10 +1661,10 @@ html {scroll-padding-top:92px;}
           sunX, horizonY, Math.max(width * 0.54, 380)
         );
         sunAura.addColorStop(0.0, 'rgba(255, 251, 235, 0.85)');
-        sunAura.addColorStop(0.14, 'rgba(251, 191, 36, 0.52)');
-        sunAura.addColorStop(0.32, 'rgba(245, 158, 11, 0.26)');
-        sunAura.addColorStop(0.55, 'rgba(234, 88, 12, 0.11)');
-        sunAura.addColorStop(1.0, 'rgba(6, 11, 20, 0)');
+        sunAura.addColorStop(0.14, 'rgba(166, 197, 234, 0.52)');
+        sunAura.addColorStop(0.32, 'rgba(31, 95, 168, 0.26)');
+        sunAura.addColorStop(0.55, 'rgba(31, 95, 168, 0.11)');
+        sunAura.addColorStop(1.0, 'rgba(11, 27, 51, 0)');
         ctx.fillStyle = sunAura;
         ctx.fillRect(0, 0, width, horizonY + 120);
 
@@ -1676,8 +1676,8 @@ html {scroll-padding-top:92px;}
         ctx.clip();
         const disc = ctx.createRadialGradient(sunX, horizonY, 2, sunX, horizonY, sunRadius);
         disc.addColorStop(0, 'rgba(255, 253, 240, 0.96)');
-        disc.addColorStop(0.6, 'rgba(251, 191, 36, 0.72)');
-        disc.addColorStop(1, 'rgba(245, 158, 11, 0)');
+        disc.addColorStop(0.6, 'rgba(166, 197, 234, 0.72)');
+        disc.addColorStop(1, 'rgba(31, 95, 168, 0)');
         ctx.fillStyle = disc;
         ctx.beginPath();
         ctx.arc(sunX, horizonY, sunRadius, 0, Math.PI * 2);
@@ -1694,7 +1694,7 @@ html {scroll-padding-top:92px;}
         ctx.lineWidth = 1;
         for (let gx = offsetX; gx < gridW; gx += spacing) {
           const fadeX = Math.max(0, 1 - gx / gridW);
-          ctx.strokeStyle = 'rgba(56, 189, 248, ' + (0.075 * fadeX).toFixed(4) + ')';
+          ctx.strokeStyle = 'rgba(166, 197, 234, ' + (0.075 * fadeX).toFixed(4) + ')';
           ctx.beginPath();
           ctx.moveTo(gx, 0);
           ctx.lineTo(gx, gridH);
@@ -1703,8 +1703,8 @@ html {scroll-padding-top:92px;}
         for (let gy = spacing; gy < gridH; gy += spacing) {
           const fadeY = Math.max(0, 1 - gy / gridH);
           const rowGrad = ctx.createLinearGradient(0, gy, gridW, gy);
-          rowGrad.addColorStop(0, 'rgba(56, 189, 248, ' + (0.08 * fadeY).toFixed(4) + ')');
-          rowGrad.addColorStop(1, 'rgba(56, 189, 248, 0)');
+          rowGrad.addColorStop(0, 'rgba(166, 197, 234, ' + (0.08 * fadeY).toFixed(4) + ')');
+          rowGrad.addColorStop(1, 'rgba(166, 197, 234, 0)');
           ctx.strokeStyle = rowGrad;
           ctx.beginPath();
           ctx.moveTo(0, gy);
@@ -1725,7 +1725,7 @@ html {scroll-padding-top:92px;}
             const ny2 = nd2.y * height + py * 0.25;
             const dist = Math.hypot(nx2 - nx, ny2 - ny);
             if (dist < (width < 640 ? 95 : 150)) {
-              ctx.strokeStyle = 'rgba(56, 189, 248, ' + ((1 - dist / 155) * 0.12).toFixed(4) + ')';
+              ctx.strokeStyle = 'rgba(166, 197, 234, ' + ((1 - dist / 155) * 0.12).toFixed(4) + ')';
               ctx.beginPath();
               ctx.moveTo(nx, ny);
               ctx.lineTo(nx2, ny2);
@@ -1735,7 +1735,7 @@ html {scroll-padding-top:92px;}
 
           ctx.beginPath();
           ctx.arc(nx, ny, nd.r, 0, Math.PI * 2);
-          ctx.fillStyle = 'rgba(56, 189, 248, ' + (0.45 * pulse).toFixed(3) + ')';
+          ctx.fillStyle = 'rgba(166, 197, 234, ' + (0.45 * pulse).toFixed(3) + ')';
           ctx.fill();
         }
         ctx.restore();
@@ -1746,14 +1746,14 @@ html {scroll-padding-top:92px;}
         waterGrad.addColorStop(0.0, '#241F2B');
         waterGrad.addColorStop(0.22, '#0E1728');
         waterGrad.addColorStop(0.6, '#08101E');
-        waterGrad.addColorStop(1.0, '#060B14');
+        waterGrad.addColorStop(1.0, '#0B1B33');
         ctx.fillStyle = waterGrad;
         ctx.fillRect(0, horizonY, width, waterH);
 
         // G. Full-Width Luminous Horizon Seam
         const seam = ctx.createLinearGradient(0, horizonY, width, horizonY);
-        seam.addColorStop(0.0, 'rgba(56, 189, 248, 0.32)');
-        seam.addColorStop(0.32, 'rgba(245, 158, 11, 0.62)');
+        seam.addColorStop(0.0, 'rgba(166, 197, 234, 0.32)');
+        seam.addColorStop(0.32, 'rgba(31, 95, 168, 0.62)');
         seam.addColorStop(0.64, 'rgba(255, 251, 235, 0.92)');
         seam.addColorStop(1.0, 'rgba(253, 164, 175, 0.42)');
         ctx.strokeStyle = seam;
@@ -1774,10 +1774,10 @@ html {scroll-padding-top:92px;}
           // Broad ambient edge-to-edge horizon sheen across the full width
           const wideAlpha = (1 - ratio) * 0.14;
           const wideGrad = ctx.createLinearGradient(0, y, width, y);
-          wideGrad.addColorStop(0.0, 'rgba(245, 158, 11, ' + (wideAlpha * 0.4).toFixed(3) + ')');
-          wideGrad.addColorStop(0.45, 'rgba(251, 191, 36, ' + wideAlpha.toFixed(3) + ')');
+          wideGrad.addColorStop(0.0, 'rgba(31, 95, 168, ' + (wideAlpha * 0.4).toFixed(3) + ')');
+          wideGrad.addColorStop(0.45, 'rgba(166, 197, 234, ' + wideAlpha.toFixed(3) + ')');
           wideGrad.addColorStop(0.65, 'rgba(253, 164, 175, ' + (wideAlpha * 0.9).toFixed(3) + ')');
-          wideGrad.addColorStop(1.0, 'rgba(234, 88, 12, ' + (wideAlpha * 0.45).toFixed(3) + ')');
+          wideGrad.addColorStop(1.0, 'rgba(31, 95, 168, ' + (wideAlpha * 0.45).toFixed(3) + ')');
           ctx.fillStyle = wideGrad;
           ctx.fillRect(0, y, width, barH);
 
@@ -1785,11 +1785,11 @@ html {scroll-padding-top:92px;}
           const spread = (width * 0.06 + ratio * width * 0.28) * (0.88 + 0.18 * Math.cos(t * 0.55 + i));
           const coreAlpha = (1 - ratio) * 0.36;
           const coreGrad = ctx.createLinearGradient(sunX - spread + wave, y, sunX + spread + wave, y);
-          coreGrad.addColorStop(0, 'rgba(234, 88, 12, 0)');
-          coreGrad.addColorStop(0.3, 'rgba(245, 158, 11, ' + (coreAlpha * 0.7).toFixed(3) + ')');
+          coreGrad.addColorStop(0, 'rgba(31, 95, 168, 0)');
+          coreGrad.addColorStop(0.3, 'rgba(31, 95, 168, ' + (coreAlpha * 0.7).toFixed(3) + ')');
           coreGrad.addColorStop(0.5, 'rgba(254, 243, 199, ' + coreAlpha.toFixed(3) + ')');
-          coreGrad.addColorStop(0.7, 'rgba(245, 158, 11, ' + (coreAlpha * 0.7).toFixed(3) + ')');
-          coreGrad.addColorStop(1, 'rgba(234, 88, 12, 0)');
+          coreGrad.addColorStop(0.7, 'rgba(31, 95, 168, ' + (coreAlpha * 0.7).toFixed(3) + ')');
+          coreGrad.addColorStop(1, 'rgba(31, 95, 168, 0)');
           ctx.fillStyle = coreGrad;
           ctx.fillRect(sunX - spread + wave, y, spread * 2, barH);
         }
@@ -1810,8 +1810,8 @@ html {scroll-padding-top:92px;}
           ctx.beginPath();
           ctx.arc(mx, my, mt.r, 0, Math.PI * 2);
           ctx.fillStyle = mt.warm
-            ? 'rgba(251, 191, 36, ' + (mt.alpha * pulse).toFixed(3) + ')'
-            : 'rgba(56, 189, 248, ' + (mt.alpha * pulse * 0.85).toFixed(3) + ')';
+            ? 'rgba(166, 197, 234, ' + (mt.alpha * pulse).toFixed(3) + ')'
+            : 'rgba(166, 197, 234, ' + (mt.alpha * pulse * 0.85).toFixed(3) + ')';
           ctx.fill();
         }
       }
