@@ -23,13 +23,7 @@
 
   <meta name="viewport" content="width=device-width, initial-scale=1">
 
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-NG2H7GWNJN"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', 'G-NG2H7GWNJN');
-  </script>
+  
 
   <link rel="stylesheet" href="assets/css/styles.css">
 <link rel="stylesheet" href="/assets/css/site-chrome.css"/>
@@ -73,7 +67,7 @@
 
       <article class="role">
         <h2>Executive Advisory, Product Marketing &amp; GTM Strategy</h2>
-        <h3>Independent Consultant | Long Island, New York | Jul 2023 – Present</h3>
+        <h3>Independent Consultant | New York, New York | Jul 2023 – Present</h3>
         <ul>
           <li>Advise B2B enterprises commercializing Physical AI, agentic AI, industrial autonomy, digital twins, edge intelligence and predictive operations on category narrative and launch strategy.</li>
           <li>Connect Product, Engineering and enterprise Sales through category narratives, launch plans and adoption programs.</li>
@@ -153,7 +147,7 @@
         </ul>
       </article>
 
-      <p class="experience-location">Based in Long Island, New York</p>
+      <p class="experience-location">Based in New York. Open to remote, hybrid, and appropriate on-site leadership opportunities.</p>
     </section>
   </main>
 
@@ -172,5 +166,54 @@
   <p>&copy; <span class="myc-year">2026</span> Muhammad Yunas. All rights reserved. | Physical AI &amp; Industrial Autonomy GTM Leader</p>
 </footer>
 <script src="/assets/js/site-chrome.js" defer></script>
+<script>
+(()=>{
+const id='G-NG2H7GWNJN',key='portfolio-analytics-v1',landing=location.pathname.startsWith('/linkedin/industrial-ai/');
+let choice='',active=false;
+try{choice=localStorage.getItem(key)||''}catch{}
+const box=document.createElement('aside');
+box.setAttribute('aria-label','Analytics preferences');
+box.style.cssText='position:fixed;bottom:12px;left:12px;max-width:min(360px,calc(100vw - 24px));z-index:99999;background:#1C345D;color:#eef3f2;border:1px solid #466487;border-radius:12px;font:14px/1.45 system-ui;padding:12px;box-shadow:0 4px 20px #0003';
+box.innerHTML='<div>Allow Google Analytics cookies to measure visits, referral sources and interactions on this portfolio? Optional. You can change this below at any time. <a style="color:#A6C5EA;text-decoration:underline" href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">How Google uses data</a></div><div style="display:flex;gap:10px;margin-top:10px"><button type="button">Allow analytics</button><button type="button">Decline</button></div>';
+const settings=document.createElement('button');
+settings.type='button';settings.textContent='Analytics preferences';
+settings.style.cssText='display:block;margin:1rem auto;padding:10px;color:#c8d7df;background:#1C345D;border-radius:8px;font:13px system-ui';
+document.body.append(settings,box);
+settings.onclick=()=>{box.hidden=false;box.querySelector('button').focus()};
+box.hidden=!!choice;
+function start(){
+ if(active)return;
+ active=true;
+ window.dataLayer=window.dataLayer||[];
+ function tag(){window.dataLayer.push(arguments)}
+ tag('js',new Date());
+ const config={allow_google_signals:false,allow_ad_personalization_signals:false};
+ tag('config',id,config);
+ const s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id='+id;document.head.append(s);
+ const send=(name,detail)=>{if(active)tag('event',name,{send_to:id,portfolio_section:detail,transport_type:'beacon'})};
+ document.addEventListener('toggle',e=>{if(e.target.open&&e.target.closest('#field-notes'))send('guide_open',e.target.closest('article').id)},true);
+ document.querySelector('#field-notes')?.addEventListener('change',e=>{if(e.target.matches('input[type=range]'))send('calculator_use',e.target.id)});
+ document.addEventListener('click',e=>{
+ const a=e.target.closest('a');if(!a)return;
+ if(a.dataset.audience)send('segment_select',a.dataset.audience);
+ if(/resume.*pdf$/i.test(a.pathname))send('resume_click','pdf');
+ else if(a.protocol==='mailto:')send('contact_click','email');
+ else if(landing&&a.origin===location.origin)send('portfolio_click',a.hash?'experience':'home');
+ },true);
+}
+box.querySelectorAll('button').forEach((button,i)=>{
+ button.style.cssText='flex:1;padding:9px 5px;background:#1C345D;color:#fff;border:1px solid #A6C5EA;border-radius:7px;cursor:pointer';
+ button.onclick=()=>{
+ choice=i?'no':'yes';try{localStorage.setItem(key,choice)}catch{}
+ box.hidden=true;
+ if(!i){window['ga-disable-'+id]=false;start();return}
+ window['ga-disable-'+id]=true;
+ for(const name of ['_ga','_ga_NG2H7GWNJN'])for(const domain of ['','; Domain=muhammad-yunas.com'])document.cookie=name+'=; Max-Age=0; Path=/'+domain;
+ if(active)location.reload();
+ };
+});
+if(choice==='yes')start();
+})();
+</script>
 </body>
 </html>
