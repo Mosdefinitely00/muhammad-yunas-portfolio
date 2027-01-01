@@ -117,7 +117,7 @@
     var d = document.createElement('div');
     d.className = 'my-tagline-wrap'; d.setAttribute('role', 'presentation');
     var t = document.createElement('p'); t.className = 'my-tagline';
-    t.innerHTML = '<span>Listen Deeply.</span> <span>Clarify Relentlessly.</span> <span>Execute Decisively.</span>';
+    t.innerHTML = '<span>Listen deeply.</span> <span>Clarify relentlessly.</span> <span>Execute decisively.</span>';
     d.appendChild(t);
     function align() {
       var ref = document.querySelector('main h1, article h1, h1') || document.querySelector('main, article');
