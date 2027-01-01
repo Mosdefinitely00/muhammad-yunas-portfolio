@@ -1,6 +1,8 @@
 # GitHub Pages (Jekyll) publish filter. Pages HTML has no front matter, so it is copied verbatim.
 # Keep internal source documents and large working files off the public site (audit M9).
 exclude:
+  - thought-leadership/muhammad_yunas_infographic.html
+  - thought-leadership/interactive_live_onboarding_suite.html
   - docs/
   - blueprint-tile.jpg
   - qa-screens/
