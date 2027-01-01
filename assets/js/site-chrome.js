@@ -22,7 +22,7 @@
     sec.className = 'myc-cta'; sec.setAttribute('aria-labelledby', 'mycCtaTitle');
     sec.innerHTML = '<div class="myc-cta-inner">' +
       '<h2 id="mycCtaTitle">Ready to Bridge Deep Tech to Enterprise Pipeline?</h2>' +
-      '<p>Available for VP / Head of Product Marketing roles and executive advisory in Physical AI &amp; Industrial Autonomy.</p>' +
+      '<p>Exploring VP and Head of Product Marketing, VP and Head of GTM, and Senior Director leadership opportunities across Physical AI, industrial AI, and enterprise technology, alongside selective executive advisory engagements.</p>' +
       '<div class="myc-cta-actions">' +
       '<a class="myc-cta-btn myc-cta-primary" href="' + BOOK + '" target="_blank" rel="noopener">Book Executive Briefing &rarr;</a>' +
       '<a class="myc-cta-btn myc-cta-outline" href="' + RESUME + '" download>Download Executive Resume (PDF)</a>' +
